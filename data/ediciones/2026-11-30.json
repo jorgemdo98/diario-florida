@@ -14,6 +14,7 @@
     "Amarilla a Górriz por explicarle el reglamento al árbitro",
     "Kevin Márquez: baja de última hora por la retirada de Marc Márquez",
     "Cinco penaltis en contra en diez jornadas",
+    "Saques de puerta: Guty no, Górriz tampoco, vuelve Guty",
     "Domingo electoral: dos votos nulos y un viaje a Salas",
     "Cinco partidos seguidos sin perder",
     "GORRIIIIIZ",
@@ -21,33 +22,91 @@
   ],
   "portada": {
     "kicker": "Jornada 10 · 3ª Asturfútbol · Grupo 2",
-    "titular": ["ROBO EN", "EL NARANCO"],
+    "titular": [
+      "ROBO EN",
+      "EL NARANCO"
+    ],
     "subtitulo": "2-0 en media hora con gol de Mingo (¡por fin!) y doblete de Jorge. Después, un 1-2 regalado, un 2-2 a la contra, un penalti que fue fuera del área y un 3-4 de Kurki anulado tras una pillería de Górriz. Empate a tres y la sensación de que el partido se perdió en el despacho del árbitro.",
     "foto": "img/ig/j10-1-portada.jpg",
     "foto_pos": "100% 30%",
     "foto_movil": "img/ig/j10-1-movil.jpg",
     "foto_pie": "El once de La Florida en El Naranco, antes del 3-3 ante el Centro Asturiano.",
-    "marcador": { "local": "centro-asturiano", "gl": 3, "gv": 3, "visitante": "florida",
-      "goles_local": ["Jorge 17' 69'", "Mingo 39'", "Amieva 40'", "Rodrigo 63' 71'p"] },
+    "marcador": {
+      "local": "centro-asturiano",
+      "gl": 3,
+      "gv": 3,
+      "visitante": "florida",
+      "goles_local": [
+        "Jorge 17' 69'",
+        "Mingo 39'",
+        "Amieva 40'",
+        "Rodrigo 63' 71'p"
+      ]
+    },
     "pieza": "cronica",
     "laterales": [
-      { "etiqueta": "Lo prometido", "titulo": "¡MINGO MARCA!", "texto": "Nueve jornadas después, minuto 39, 0-2 en El Naranco. Prometimos portada. Aquí la tiene.", "foto": "img/memes/2026-11-30-7.jpg", "pieza": "mingo", "tono": "naranja" },
-      { "etiqueta": "MVP", "titulo": "JORGE, DOBLETE... Y TRISTE OTRA VEZ", "texto": "Dos goles, el más votado, y Mesa delante de él: «¿Pero por qué nadie ha votado a Ariel?».", "foto": "img/memes/2026-11-30-1.jpg", "pieza": "mvp", "tono": "negro" },
-      { "etiqueta": "Picardía", "titulo": "GÓRRIZ SACA RÁPIDO, EL ÁRBITRO NO", "texto": "El capitán pilla dormido al Centro Asturiano, Kurki marca el 3-4 y el árbitro lo anula. Amarilla incluida.", "foto": "img/memes/2026-11-30-3.jpg", "pieza": "gorriz" },
-      { "etiqueta": "Exclusiva", "titulo": "KEVIN MÁRQUEZ", "texto": "Convocado, esperado de titular... y en Valencia viendo la retirada de Marc Márquez. Mesa ya tiene castigo.", "foto": "img/memes/2026-11-30-2.jpg", "pieza": "kevin" }
+      {
+        "etiqueta": "Lo prometido",
+        "titulo": "¡MINGO MARCA!",
+        "texto": "Nueve jornadas después, minuto 39, 0-2 en El Naranco. Prometimos portada. Aquí la tiene.",
+        "foto": "img/memes/2026-11-30-7.jpg",
+        "pieza": "mingo",
+        "tono": "naranja"
+      },
+      {
+        "etiqueta": "MVP",
+        "titulo": "JORGE, DOBLETE... Y TRISTE OTRA VEZ",
+        "texto": "Dos goles, el más votado, y Mesa delante de él: «¿Pero por qué nadie ha votado a Ariel?».",
+        "foto": "img/memes/2026-11-30-1.jpg",
+        "pieza": "mvp",
+        "tono": "negro"
+      },
+      {
+        "etiqueta": "Picardía",
+        "titulo": "GÓRRIZ SACA RÁPIDO, EL ÁRBITRO NO",
+        "texto": "El capitán pilla dormido al Centro Asturiano, Kurki marca el 3-4 y el árbitro lo anula. Amarilla incluida.",
+        "foto": "img/memes/2026-11-30-3.jpg",
+        "pieza": "gorriz"
+      },
+      {
+        "etiqueta": "Exclusiva",
+        "titulo": "KEVIN MÁRQUEZ",
+        "texto": "Convocado, esperado de titular... y en Valencia viendo la retirada de Marc Márquez. Mesa ya tiene castigo.",
+        "foto": "img/memes/2026-11-30-2.jpg",
+        "pieza": "kevin"
+      }
     ],
     "franja": [
-      { "etiqueta": "Estadística", "titulo": "EL CONTADOR DE LOS ONCE METROS", "texto": "Cinco penaltis en contra en diez jornadas. Dos en los dos últimos partidos.", "pieza": "penaltis" },
-      { "etiqueta": "Domingo electoral", "titulo": "DOS NULOS Y UN VIAJE A SALAS", "texto": "La plantilla también votó. Más o menos.", "pieza": "elecciones" },
-      { "etiqueta": "Próximo rival", "titulo": "GRISÚ", "texto": "7 puntos, pero le ganó 3-1 al Centro Asturiano. Dom 6/12, a domicilio.", "pieza": "previa", "escudo": "grisu" }
+      {
+        "etiqueta": "Estadística",
+        "titulo": "EL CONTADOR DE LOS ONCE METROS",
+        "texto": "Cinco penaltis en contra en diez jornadas. Dos en los dos últimos partidos.",
+        "pieza": "penaltis"
+      },
+      {
+        "etiqueta": "Domingo electoral",
+        "titulo": "DOS NULOS Y UN VIAJE A SALAS",
+        "texto": "La plantilla también votó. Más o menos.",
+        "pieza": "elecciones"
+      },
+      {
+        "etiqueta": "Próximo rival",
+        "titulo": "GRISÚ",
+        "texto": "7 puntos, pero le ganó 3-1 al Centro Asturiano. Dom 6/12, a domicilio.",
+        "pieza": "previa",
+        "escudo": "grisu"
+      }
     ]
   },
   "piezas": [
     {
-      "id": "cronica", "seccion": "Crónica", "firma": "Redacción",
+      "id": "cronica",
+      "seccion": "Crónica",
+      "firma": "Redacción",
       "titulo": "Robo en El Naranco: La Florida se pone 0-2, el árbitro se pone 3-3",
       "subtitulo": "Media hora de dominio absoluto, gol de Mingo, doblete de Jorge y un final de los que se recuerdan: penalti por una falta fuera del área y un 3-4 anulado por sacar rápido una falta. Quinto partido seguido sin perder.",
-      "foto": "img/memes/2026-11-30-5.jpg", "foto_pie": "La Florida, minuto 71, tras el penalti.",
+      "foto": "img/memes/2026-11-30-5.jpg",
+      "foto_pie": "La Florida, minuto 71, tras el penalti.",
       "cuerpo": [
         "Domingo a las 10:00, campo de **El Naranco** y enfrente el **Centro Asturiano**, tercero, que venía de perder en Grisú. Partido duro. Y La Florida salió a por él: **dominio clarísimo durante los primeros 35 minutos**, ocasiones de sobra y dos goles que pudieron ser más.",
         "Abrió **Jorge Álvarez** en el **17'** (0-1). Y en el **39'** llegó la noticia de la temporada: **gol de Mingo**, 0-2, **nueve jornadas después** (ver pieza aparte). El partido parecía encarrilado. Duró un minuto: en el **40'**, una jugada desafortunada **encadenando varios errores** acabó con el **1-2** de **Daniel Amieva** casi al final de la primera parte. Antes del descanso vio amarilla **Mesa** (43').",
@@ -58,10 +117,14 @@
       ]
     },
     {
-      "id": "mingo", "seccion": "Lo prometido", "saga": "sequia-mingo", "firma": "Redacción",
+      "id": "mingo",
+      "seccion": "Lo prometido",
+      "saga": "sequia-mingo",
+      "firma": "Redacción",
       "titulo": "¡MINGO MARCA! Se acaba la sequía más larga de La Florida en el minuto 39",
       "subtitulo": "Nueve jornadas, un 9-0 sin mojar, el colista sin mojar, el Berrón sin mojar. Y en El Naranco, el 0-2. Esta redacción prometió portada. Cumplimos.",
-      "foto": "img/memes/2026-11-30-7.jpg", "foto_pie": "El contador de la sequía de Mingo, oficialmente a cero.",
+      "foto": "img/memes/2026-11-30-7.jpg",
+      "foto_pie": "El contador de la sequía de Mingo, oficialmente a cero.",
       "cuerpo": [
         "Lo escribimos hace semanas y lo repetimos cada lunes: **el día que Mingo marque, portada**. Ese día ha llegado. Domingo 29 de noviembre, **minuto 39**, campo de El Naranco: **gol de Mingo** y **0-2** para La Florida.",
         "El contador decía **9 jornadas sin marcar en liga**. Había sido MVP en San Ignacio sin marcar. No marcó en el **9-0** al Juvencia B, cuando marcaba todo el mundo. No marcó al **colista**. Jugó los **90 minutos** ante el Berrón sin marcar. Y cuando ya nadie lo esperaba, apareció.",
@@ -70,10 +133,14 @@
       ]
     },
     {
-      "id": "mvp", "seccion": "MVP de la jornada", "saga": "jorge-triste", "firma": "Gabinete de investigación",
+      "id": "mvp",
+      "seccion": "MVP de la jornada",
+      "saga": "jorge-triste",
+      "firma": "Gabinete de investigación",
       "titulo": "Jorge Álvarez, MVP con doblete... y Mesa preguntando por Ariel delante de él",
       "subtitulo": "Dos goles, el más votado del vestuario y, por fin, una alegría para el otro Jorge. Hasta que habló el entrenador.",
-      "foto": "img/memes/2026-11-30-1.jpg", "foto_pie": "La elección del MVP, según Mesa.",
+      "foto": "img/memes/2026-11-30-1.jpg",
+      "foto_pie": "La elección del MVP, según Mesa.",
       "cuerpo": [
         "Hace dos ediciones, un lector nos alertaba: **«¿Qué le pasa a Jorge?»**. El otro Jorge, el de verdad, estaba triste, sin gol y con teorías para todos los gustos. Esta semana, **Jorge Álvarez** ha respondido de la mejor manera: **dos goles** en El Naranco, en el **17'** y en el **69'**, este último en la jugada ensayada de córner. Con ellos llega a **4 goles** en liga.",
         "El vestuario lo tuvo claro: **MVP de la jornada**. Fin de la tristeza. O eso parecía.",
@@ -82,10 +149,13 @@
       ]
     },
     {
-      "id": "gorriz", "seccion": "El capitán", "firma": "Redacción",
+      "id": "gorriz",
+      "seccion": "El capitán",
+      "firma": "Redacción",
       "titulo": "Górriz, el capitán pícaro: saca rápido, Kurki marca y el árbitro se inventa el reglamento",
       "subtitulo": "Una falta sacada con veteranía, un 3-4 anulado, una amarilla por protestar... y, de propina, el grito que el vestuario ya imita: «¡GORRIIIIIZ!».",
-      "foto": "img/memes/2026-11-30-3.jpg", "foto_pie": "La jugada del 3-4, en cuatro viñetas.",
+      "foto": "img/memes/2026-11-30-3.jpg",
+      "foto_pie": "La jugada del 3-4, en cuatro viñetas.",
       "cuerpo": [
         "Últimos minutos, 3-3, falta a favor cerca de la frontal. Los jugadores del Centro Asturiano rodean al árbitro para protestar. Y **Pedro Górriz**, capitán, presidente y jugador, ve lo que nadie más ve: **el balón parado y la defensa rival hablando**. En un alarde de **picardía y veteranía**, saca la falta disimuladamente y deja a **Kurki solo contra el portero**. Kurki no perdona: **3-4**.",
         "Pero el árbitro **lo anula**. Su explicación: aunque no había sacado tarjeta ni Górriz había pedido barrera, **había que esperar a que pitase**, porque él estaba ocupado hablando con el rival. Según Górriz, y según el reglamento, que permite sacar rápido una falta si nadie ha pedido distancia y no hay tarjeta de por medio, **ahí no había que esperar a nada**. Górriz se lo explicó al árbitro con energía. El árbitro le respondió con **una amarilla** (90'+3).",
@@ -94,10 +164,14 @@
       ]
     },
     {
-      "id": "kevin", "seccion": "Exclusiva", "saga": "kevin-y-la-noche", "firma": "Gabinete de investigación",
+      "id": "kevin",
+      "seccion": "Exclusiva",
+      "saga": "kevin-y-la-noche",
+      "firma": "Gabinete de investigación",
       "titulo": "Kevin Márquez: convocado, esperado de titular... y en Valencia viendo retirarse a Marc Márquez",
       "subtitulo": "Una llamada de última hora, un viaje con todo pagado y un fin de semana entre cervezas y motos. Mesa no se lo ha tomado bien: castigo y apodo nuevo.",
-      "foto": "img/memes/2026-11-30-2.jpg", "foto_pie": "La convocatoria del fin de semana, según Kevin.",
+      "foto": "img/memes/2026-11-30-2.jpg",
+      "foto_pie": "La convocatoria del fin de semana, según Kevin.",
       "cuerpo": [
         "**Kevin** entró en la convocatoria para El Naranco y todo apuntaba a que sería **titular**. Pero a última hora sonó el teléfono: una invitación para ir a **Valencia** a ver **la carrera en la que se retiraba Marc Márquez**, **con todos los gastos pagados**.",
         "Kevin dijo que sí. Y se pasó el fin de semana en Valencia **entre cervezas y motos**, en lugar de **entre cervezas y balones de fútbol**. En el acta del domingo no aparece ni en el banquillo.",
@@ -106,10 +180,14 @@
       ]
     },
     {
-      "id": "penaltis", "seccion": "Estadística", "saga": "contador-penaltis", "firma": "Redacción",
+      "id": "penaltis",
+      "seccion": "Estadística",
+      "saga": "contador-penaltis",
+      "firma": "Redacción",
       "titulo": "El contador de los once metros: cinco penaltis en contra en diez jornadas (y los que no se pitaron)",
       "subtitulo": "La sensación en el vestuario es que nos pitan casi un penalti por partido. Hemos ido a las actas. La sensación no anda tan desencaminada.",
-      "foto": "img/memes/2026-11-30-8.jpg", "foto_pie": "El contador oficial de penaltis de La Florida. Se actualizará cada semana.",
+      "foto": "img/memes/2026-11-30-8.jpg",
+      "foto_pie": "El contador oficial de penaltis de La Florida. Se actualizará cada semana.",
       "cuerpo": [
         "A petición del vestuario, esta redacción estrena **contador de penaltis**. Fuente: **las actas oficiales de Asturfútbol** de las diez jornadas, que marcan qué goles fueron de penalti.",
         "**En contra: 5 penaltis encajados.** En la **J4** (La Fresneda, 32'), la **J5** (Siero B, 90'+5), la **J6** (San Ignacio, 67'), la **J9** (Berrón, 72') y la **J10** (Centro Asturiano, 71'). Son **0,5 por partido**, pero **dos en los dos últimos partidos** y **tres en las últimas cinco jornadas**. Y eso sin contar los que el árbitro **no pitó**: la **mano de Poli** ante el Rosal (J8) y la **mano de Giorgio** ante el Berrón (J9). Con esos dos, **siete penaltis en diez partidos**: casi uno por partido. La sensación del vestuario, confirmada.",
@@ -118,10 +196,14 @@
       ]
     },
     {
-      "id": "servidor", "seccion": "El rincón del servidor", "saga": "rincon-del-servidor", "firma": "Giorgio",
+      "id": "servidor",
+      "seccion": "El rincón del servidor",
+      "saga": "rincon-del-servidor",
+      "firma": "Giorgio",
       "titulo": "El 2-2 fue culpa mía: salgo a destiempo, me trabo y me caigo",
       "subtitulo": "Titular en El Naranco. Salgo mal, a destiempo, me quedo trabado y me caigo. Lo cuento con la honestidad que exige el oficio.",
-      "foto": "img/memes/2026-11-30-6.jpg", "foto_pie": "Mi versión del 2-2.",
+      "foto": "img/memes/2026-11-30-6.jpg",
+      "foto_pie": "Mi versión del 2-2.",
       "cuerpo": [
         "Minuto 63. Sacamos un córner, no sale y nos cogen la contra. Atrás quedamos **uno contra dos**. Y ahí estoy yo. Salgo **mal y a destiempo** a despejar el balón, me quedo **trabado**, me **caigo**... y lo que era un uno contra dos pasa a ser **un dos contra uno contra Guty**. No perdonan: **2-2**.",
         "Lo reconozco: **el 2-2 es mío**. Si llegamos a estar más acertados de cara a puerta en la primera parte, y yo en defensa en esa jugada, hoy estaríamos hablando de una victoria.",
@@ -130,7 +212,25 @@
       ]
     },
     {
-      "id": "elecciones", "seccion": "Domingo electoral", "firma": "Gabinete de investigación",
+      "id": "saque",
+      "seccion": "La portería",
+      "saga": "guerra-porteros",
+      "firma": "Gabinete de investigación",
+      "titulo": "El saque de puerta, esa patata caliente: Guty no la pega, Górriz tampoco y vuelta a empezar",
+      "subtitulo": "En El Naranco se vivió un drama en tres actos cada vez que el balón salía por la línea de fondo. Spoiler: no hubo final feliz.",
+      "foto": "img/memes/2026-11-30-9.jpg",
+      "foto_pie": "Guty y Górriz, decidiendo quién saca el siguiente.",
+      "cuerpo": [
+        "**Primer acto.** Guty vuelve a la portería y, con ella, a los **saques de puerta**. Y el domingo no era su día: cada saque costaba un mundo y el balón salía con más esperanza que dirección. El Centro Asturiano, agradecido.",
+        "**Segundo acto.** Ante la situación, el capitán toma la iniciativa. **Górriz** se hace cargo de los saques de fondo, con la seguridad de quien grita «¡GORRIIIIZ!» en los córners. El resultado, según fuentes del vestuario, fue **igual de poco acertado**. Ni más ni menos: igual.",
+        "**Tercer acto.** Visto lo visto, Górriz tomó la decisión más sensata de la mañana: **devolverle el balón a Guty** y que volviera a sacar él. Vuelta a la casilla de salida. Un círculo perfecto.",
+        "Esta redacción propone una solución para Grisú: que saque **Fran**, que está en el banquillo y descansado. O, como pedían los lectores hace unas semanas para la portería, **los dos a la vez**, uno por cada palo."
+      ]
+    },
+    {
+      "id": "elecciones",
+      "seccion": "Domingo electoral",
+      "firma": "Gabinete de investigación",
       "titulo": "La plantilla también votó: dos votos nulos, un remordimiento, un viaje a Salas y una hora de cola en Gijón",
       "subtitulo": "El domingo no solo hubo fútbol. Hubo urnas. Y La Florida las afrontó con el mismo acierto que la primera parte en El Naranco.",
       "cuerpo": [
@@ -141,7 +241,9 @@
       ]
     },
     {
-      "id": "tercer-tiempo", "seccion": "Tercer tiempo", "firma": "Redacción",
+      "id": "tercer-tiempo",
+      "seccion": "Tercer tiempo",
+      "firma": "Redacción",
       "titulo": "Comida post-partido, segunda edición: el Club del Humo da declaraciones",
       "subtitulo": "Hubo otra comida tras el partido. Y esta vez, un grupo de la plantilla se prestó a hablar con esta redacción.",
       "cuerpo": [
@@ -151,11 +253,13 @@
       ]
     },
     {
-      "id": "contadores", "seccion": "Los contadores", "firma": "Redacción",
+      "id": "contadores",
+      "seccion": "Los contadores",
+      "firma": "Redacción",
       "titulo": "Guty vuelve a la portería, Diego vuelve a la lista, Kurki vuelve a marcar (y se lo anulan)",
       "subtitulo": "Repaso a las sagas abiertas tras la jornada 10.",
       "cuerpo": [
-        "**La guerra de los guantes**: **Guty** recupera la titularidad tras dos jornadas de Fran y encaja tres, uno de penalti y otro en un dos contra uno en el que poco pudo hacer. **Fran**, al banquillo. La Chopa descansa.",
+        "**La guerra de los guantes**: **Guty** recupera la titularidad tras dos jornadas de Fran y encaja tres, uno de penalti y otro en un dos contra uno en el que poco pudo hacer. **Fran**, al banquillo. La Chopa descansa. Lo de los saques de puerta merece pieza aparte (ver «El saque de puerta, esa patata caliente»).",
         "**Diego**: vuelve a la convocatoria tras quedarse fuera ante el Berrón y entra en el **81'** por Ari. Titularidades en liga: **0 en 10 jornadas**.",
         "**Kurki**: de vuelta al campo tras dos semanas entre el isquio y el dedo. Entra en el **64'**, marca el **3-4** y **se lo anulan**. Su séptimo gol tendrá que esperar.",
         "**Manute**: vuelve a una convocatoria tras la rotura en el aductor. No juega, pero ya está. Las chilenas, de momento, prohibidas.",
@@ -164,7 +268,9 @@
       ]
     },
     {
-      "id": "tabla", "seccion": "La tabla", "firma": "Redacción",
+      "id": "tabla",
+      "seccion": "La tabla",
+      "firma": "Redacción",
       "titulo": "Celtic y La Manjoya siguen a lo suyo; La Florida cae a la séptima plaza con cinco partidos sin perder",
       "subtitulo": "Empatar en el campo del tercero no basta: Guillén gana en La Fresneda y nos adelanta.",
       "cuerpo": [
@@ -175,7 +281,9 @@
       ]
     },
     {
-      "id": "previa", "seccion": "Previa J11", "firma": "Redacción",
+      "id": "previa",
+      "seccion": "Previa J11",
+      "firma": "Redacción",
       "titulo": "A Grisú, que es colista de casi todo menos de ganar al Centro Asturiano",
       "subtitulo": "Decimotercero con 7 puntos, pero hace dos jornadas le metió tres al tercer clasificado. Partido trampa de manual.",
       "escudo": "grisu",
@@ -188,25 +296,84 @@
     }
   ],
   "breves": [
-    { "titulo": "Nadie acertó lo de Kevin", "texto": "El jurado popular votó «ni uno» (8) y «dos de dos» (3) sobre la promesa de Kevin. Cumplió uno de dos: el del Berrón, en casa. Esa opción no la votó nadie." },
-    { "titulo": "El gol del 51', en tablas", "texto": "Los lectores no se ponen de acuerdo sobre el 1-0 ante el Berrón: 3 votos para Colli, 3 para Pelayo y solo 1 para «en propia», que era la versión del vestuario." },
-    { "titulo": "Cinco sin perder", "texto": "San Ignacio (2-4), Juvencia B (9-0), Rosal (0-2), Berrón (1-1) y Centro Asturiano (3-3): 19 goles a favor y 6 en contra." },
-    { "titulo": "Rodrigo García, verdugo", "texto": "El delantero del Centro Asturiano marcó dos (uno de penalti) y llega a 11 goles, segundo en la tabla de goleadores (empatado con Suárez Alcántara y Pérez Nina) tras Darío Rivera (Guillén, 15)." }
+    {
+      "titulo": "Nadie acertó lo de Kevin",
+      "texto": "El jurado popular votó «ni uno» (8) y «dos de dos» (3) sobre la promesa de Kevin. Cumplió uno de dos: el del Berrón, en casa. Esa opción no la votó nadie."
+    },
+    {
+      "titulo": "El gol del 51', en tablas",
+      "texto": "Los lectores no se ponen de acuerdo sobre el 1-0 ante el Berrón: 3 votos para Colli, 3 para Pelayo y solo 1 para «en propia», que era la versión del vestuario."
+    },
+    {
+      "titulo": "Cinco sin perder",
+      "texto": "San Ignacio (2-4), Juvencia B (9-0), Rosal (0-2), Berrón (1-1) y Centro Asturiano (3-3): 19 goles a favor y 6 en contra."
+    },
+    {
+      "titulo": "Rodrigo García, verdugo",
+      "texto": "El delantero del Centro Asturiano marcó dos (uno de penalti) y llega a 11 goles, segundo en la tabla de goleadores (empatado con Suárez Alcántara y Pérez Nina) tras Darío Rivera (Guillén, 15)."
+    }
   ],
   "memes": [
-    { "img": "img/memes/2026-11-30-7.jpg", "alt": "Se acabó la sequía: Mingo marca en el minuto 39", "pieza": "mingo" },
-    { "img": "img/memes/2026-11-30-1.jpg", "alt": "El novio distraído: Mesa mirando a Ariel mientras Jorge Álvarez, MVP con dos goles, le mira", "pieza": "mvp" },
-    { "img": "img/memes/2026-11-30-3.jpg", "alt": "El plan de Gru: saco rápido la falta, Kurki solo, gol 3-4, anulado y amarilla para mí", "pieza": "gorriz" },
-    { "img": "img/memes/2026-11-30-4.jpg", "alt": "Roll Safe: no puedes fallar el remate si gritas GORRIIIIZ y luego no rematas", "pieza": "gorriz" },
-    { "img": "img/memes/2026-11-30-2.jpg", "alt": "Drake: jugar contra el Centro Asturiano no; ver retirarse a Marc Márquez en Valencia con todo pagado sí", "pieza": "kevin" },
-    { "img": "img/memes/2026-11-30-5.jpg", "alt": "This is fine: tercer penalti en contra en cinco jornadas", "pieza": "penaltis" },
-    { "img": "img/memes/2026-11-30-8.jpg", "alt": "El contador de los once metros: 5 penaltis en contra y 2 a favor", "pieza": "penaltis" },
-    { "img": "img/memes/2026-11-30-6.jpg", "alt": "Winnie the Pooh: salir a destiempo y caerme; invitar al rival a un 2 contra 1 con Guty", "pieza": "servidor" }
+    {
+      "img": "img/memes/2026-11-30-7.jpg",
+      "alt": "Se acabó la sequía: Mingo marca en el minuto 39",
+      "pieza": "mingo"
+    },
+    {
+      "img": "img/memes/2026-11-30-1.jpg",
+      "alt": "El novio distraído: Mesa mirando a Ariel mientras Jorge Álvarez, MVP con dos goles, le mira",
+      "pieza": "mvp"
+    },
+    {
+      "img": "img/memes/2026-11-30-3.jpg",
+      "alt": "El plan de Gru: saco rápido la falta, Kurki solo, gol 3-4, anulado y amarilla para mí",
+      "pieza": "gorriz"
+    },
+    {
+      "img": "img/memes/2026-11-30-4.jpg",
+      "alt": "Roll Safe: no puedes fallar el remate si gritas GORRIIIIZ y luego no rematas",
+      "pieza": "gorriz"
+    },
+    {
+      "img": "img/memes/2026-11-30-2.jpg",
+      "alt": "Drake: jugar contra el Centro Asturiano no; ver retirarse a Marc Márquez en Valencia con todo pagado sí",
+      "pieza": "kevin"
+    },
+    {
+      "img": "img/memes/2026-11-30-9.jpg",
+      "alt": "Spider-Man señalándose: Guty y Górriz con el saque de puerta, «sácalo tú», «no, sácalo tú»",
+      "pieza": "saque"
+    },
+    {
+      "img": "img/memes/2026-11-30-5.jpg",
+      "alt": "This is fine: tercer penalti en contra en cinco jornadas",
+      "pieza": "penaltis"
+    },
+    {
+      "img": "img/memes/2026-11-30-8.jpg",
+      "alt": "El contador de los once metros: 5 penaltis en contra y 2 a favor",
+      "pieza": "penaltis"
+    },
+    {
+      "img": "img/memes/2026-11-30-6.jpg",
+      "alt": "Winnie the Pooh: salir a destiempo y caerme; invitar al rival a un 2 contra 1 con Guty",
+      "pieza": "servidor"
+    }
   ],
   "encuesta": {
     "id": "mvp-j10",
     "pregunta": "Mesa pregunta por qué nadie votó a Ariel. ¿Quién fue el MVP en El Naranco?",
-    "opciones": ["Jorge Álvarez: dos goles son dos goles", "Ariel: lo dice Mesa", "Mingo: nueve jornadas esperando", "Górriz: por la pillería del 3-4"]
+    "opciones": [
+      "Jorge Álvarez: dos goles son dos goles",
+      "Ariel: lo dice Mesa",
+      "Mingo: nueve jornadas esperando",
+      "Górriz: por la pillería del 3-4"
+    ]
   },
-  "proximo": { "j": 11, "fecha": "2026-12-06", "rival": "grisu", "casa": false }
+  "proximo": {
+    "j": 11,
+    "fecha": "2026-12-06",
+    "rival": "grisu",
+    "casa": false
+  }
 }
