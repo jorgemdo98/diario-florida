@@ -81,6 +81,14 @@ const API = {
   async get(tabla, q) { const r = await fetch(`${CFG.supabaseUrl}/rest/v1/${tabla}?${q}`, { headers: this.h() }); if (!r.ok) throw new Error(await r.text()); return r.json(); },
   async post(tabla, fila) { const r = await fetch(`${CFG.supabaseUrl}/rest/v1/${tabla}`, { method: "POST", headers: { ...this.h(), Prefer: "return=minimal" }, body: JSON.stringify(fila) }); if (!r.ok) throw new Error(await r.text()); }
 };
+/* Réplicas a piezas que no existen en esta web (p. ej. las de una edición especial publicada aparte,
+   que comparte la base de datos) no se muestran ni en «La voz del lector» ni en el buzón. */
+const piezasDeEstaWeb = async () => {
+  const idx = await getJSON("data/ediciones/index.json");
+  const eds = await Promise.all(idx.map(e => getJSON(`data/ediciones/${e.fecha}.json`).catch(() => null)));
+  const s = new Set(); eds.forEach(e => e && e.piezas.forEach(x => s.add(e.fecha + "/" + x.id))); return s;
+};
+const deEstaWeb = (c, s) => !c.pieza || s.has(c.edicion + "/" + c.pieza);
 const SIN_BACKEND = `<p class="aviso">El buzón aún no está conectado. En cuanto la redacción active la base de datos podrás escribir aquí.</p>`;
 const votante = () => { let v = ls.get("florida-votante"); if (!v) { v = Math.random().toString(36).slice(2) + Date.now().toString(36); ls.set("florida-votante", v); } return v; };
 
@@ -191,7 +199,8 @@ async function vozDelLector(cont, ed, prev, esUltima) {
   const q = `select=created_at,edicion,pieza,tipo,nombre,titulo,texto,enlace&and=(created_at.gte.${encodeURIComponent(desde)},created_at.lt.${encodeURIComponent(hasta)})&order=created_at.asc&limit=200`;
   let items = [], veredicto = "", espera = 0;
   try {
-    items = await API.get("comentarios", q);
+    const validas = await piezasDeEstaWeb();
+    items = (await API.get("comentarios", q)).filter(c => deEstaWeb(c, validas));
     if (prev) {
       const pe = await getJSON(`data/ediciones/${prev.fecha}.json`);
       if (pe.encuesta) {
@@ -386,7 +395,8 @@ async function paginaBuzon(root) {
   const cargar = async () => {
     if (!API.ok) return;
     try {
-      const cs = await API.get("comentarios", "select=nombre,tipo,titulo,texto,pieza,enlace,created_at&order=created_at.desc&limit=30");
+      const validas = await piezasDeEstaWeb();
+      const cs = (await API.get("comentarios", "select=edicion,nombre,tipo,titulo,texto,pieza,enlace,created_at&order=created_at.desc&limit=40")).filter(c => deEstaWeb(c, validas)).slice(0, 30);
       ultimos.innerHTML = cs.length ? cs.map(c => `<div class="c-item"><div class="q">${esc(c.nombre)} <span class="aviso">· ${esc(c.tipo)}${c.pieza ? " · sobre «" + esc(c.titulo || c.pieza) + "»" : c.titulo ? " · «" + esc(c.titulo) + "»" : ""}</span><time>${hace(c.created_at)}</time></div><p>${esc(c.texto)}</p>${c.enlace ? `<p><a href="${esc(c.enlace)}" target="_blank" rel="noopener nofollow">Ver adjunto</a></p>` : ""}</div>`).join("") : `<p class="c-vacio">Vacío. ¿Nadie tiene nada que contar?</p>`;
     } catch { ultimos.innerHTML = `<p class="aviso err">No se pudo cargar el buzón.</p>`; }
   };

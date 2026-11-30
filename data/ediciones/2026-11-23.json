@@ -49,7 +49,7 @@
         "titulo": "IÑAKI YA CARBURA",
         "texto": "Primer partido de titular, de lateral izquierdo, y de lo mejor del equipo. Hasta marcó, pero se lo anularon.",
         "foto": "img/mvp/j9-inaki.jpg",
-        "pieza": "mvp",
+        "pieza": "inaki",
         "tono": "naranja"
       },
       {
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "id": "mvp",
+      "id": "inaki",
       "seccion": "MVP de la jornada",
       "firma": "Redacción",
       "titulo": "Iñaki, el último fichaje ya carbura: titular, lateral izquierdo y MVP del vestuario",
@@ -282,7 +282,7 @@
     {
       "img": "img/mvp/j9-inaki.jpg",
       "alt": "Iñaki, MVP de la jornada 9",
-      "pieza": "mvp"
+      "pieza": "inaki"
     },
     {
       "foto": "img/vestuario/j9-colli-solo.jpg",
