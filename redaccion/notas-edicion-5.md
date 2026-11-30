@@ -13,8 +13,7 @@ el buzón (Supabase), el acta de la J11 y las sagas abiertas.
 - **Górriz**: ¿remata por fin algún córner después de gritar «¡GORRIIIIZ!»?
 - **Pope**: vuelve tras la sanción. **Colli** y **Serra**: no estuvieron en la J10.
 - **Diego**: 0 titularidades en 10 jornadas.
-- **Fotos**: la J10 salió con una foto de archivo en portada. Pedir fotos del partido y una de Jorge Álvarez
-  (para un cartel de MVP).
+- **Fotos**: pedir fotos del partido y una de Jorge Álvarez sola (para un cartel de MVP).
 
 ## Entrenamientos
 
