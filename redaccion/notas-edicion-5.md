@@ -11,7 +11,7 @@ el buzón (Supabase), el acta de la J11 y las sagas abiertas.
   parados o fallados (el acta solo recoge los que acaban en gol): preguntar en el vestuario.
 - **Jorge Álvarez**: saga `jorge-triste`. Encuesta `mvp-j10` (Jorge / Ariel / Mingo / Górriz) → publicar el veredicto.
 - **Górriz**: ¿remata por fin algún córner después de gritar «¡GORRIIIIZ!»?
-- **Pope**: vuelve tras la sanción. **Colli** y **Serra**: no estuvieron en la J10.
+- **Pope**: vuelve tras la sanción. **Colli**: baja en la J10 por la lesión del partido ante el Berrón. ¿Llega a Grisú?
 - **Diego**: 0 titularidades en 10 jornadas.
 - **Fotos**: pedir fotos del partido y una de Jorge Álvarez sola (para un cartel de MVP).
 
