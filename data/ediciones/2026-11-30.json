@@ -232,11 +232,14 @@
       "titulo": "Comida post-partido, segunda edición: el Club del Porro da declaraciones",
       "subtitulo": "Hubo otra comida tras el partido. Y esta vez, un grupo de la plantilla se prestó a hablar con esta redacción. De paso, se habló de banquillos.",
       "cuerpo": [
-        "Tras el 3-3, **unos cuantos** volvieron a juntarse para comer. Entre ellos, una facción del vestuario ya conocida como **el Club del Porro**: **Pope**, **Edu**, **Luca** e **Iñaki**.",
-        "**Luca** quiso dejar las cosas claras: **lo está dejando**. Prueba de ello, según él mismo: **no fumaba desde por la mañana**.",
-        "**Pope**, por su parte, hizo una confesión: **no bebía alcohol hasta que se unió al club**. La redacción ha investigado quién fue el responsable de semejante cambio. Las pistas apuntan en una sola dirección: **está claro que ha sido culpa de Kevin**. Kevin, por cierto, estaba en Valencia. Ni así se libra.",
-        "**Y un rumor.** En la sobremesa empezó a correr una voz: **Edu** podría pasar a ser **el segundo entrenador del equipo**. Hace unas semanas ya se ofreció en el grupo para ayudar a Mesa «hasta que se recupere», y la oferta parece que va en serio. La pregunta que se hace el vestuario es otra: **¿segundo entrenador... o primero?** Mesa, que ya tiene bastante con Kevin Márquez, no ha querido hacer declaraciones."
-      ]
+        "Tras el 3-3, **unos cuantos** volvieron a juntarse para comer. Entre ellos, una facción del vestuario ya conocida como **el Club del Porro**, con escudo propio y alineación de superhéroes: **Peta-Man** (Edu), **Capitán Calada** (Pope), **Rayo Verde** (Iñaki) y **el Viajero Astral** (Luca). El traje de **Weederman** sigue colgado en el vestuario, a la espera de nuevo fichaje.",
+        "**El Viajero Astral** quiso dejar las cosas claras: **lo está dejando**. Prueba de ello, según él mismo: **no fumaba desde por la mañana**.",
+        "**Capitán Calada**, por su parte, hizo una confesión: **no bebía alcohol hasta que se unió al club**. La redacción ha investigado quién fue el responsable de semejante cambio. Las pistas apuntan en una sola dirección: **está claro que ha sido culpa de Kevin**. Kevin, por cierto, estaba en Valencia. Ni así se libra.",
+        "**Y un rumor.** En la sobremesa empezó a correr una voz: **Edu**, alias **Peta-Man**, podría pasar a ser **el segundo entrenador del equipo**. Hace unas semanas ya se ofreció en el grupo para ayudar a Mesa «hasta que se recupere», y la oferta parece que va en serio. La pregunta que se hace el vestuario es otra: **¿segundo entrenador... o primero?** Mesa, que ya tiene bastante con Kevin Márquez, no ha querido hacer declaraciones."
+      ],
+      "saga": "club-del-porro",
+      "foto": "img/escudos/club-del-porro.jpg",
+      "foto_pie": "Escudo oficial (oficioso) del Club del Porro."
     },
     {
       "id": "contadores",
