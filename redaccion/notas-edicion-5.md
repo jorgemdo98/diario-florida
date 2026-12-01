@@ -15,6 +15,9 @@ el buzón (Supabase), el acta de la J11 y las sagas abiertas.
 - **Diego**: 0 titularidades en 10 jornadas.
 - **Fotos**: pedir fotos del partido y una de Jorge Álvarez sola (para un cartel de MVP).
 
+- **Club del Porro**: motes en `CLAUDE.md` (Peta-Man, Capitán Calada, Rayo Verde, Viajero Astral; Weederman libre).
+  Rumor: Edu (Peta-Man), ¿segundo entrenador?
+
 ## Entrenamientos
 
 - (por rellenar)

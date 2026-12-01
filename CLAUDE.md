@@ -75,6 +75,9 @@ supabase/schema.sql   tablas `comentarios` y `votos`
 - Entrenador: Francisco Javier Mesa. Presidente (y jugador): Pedro Górriz.
 - Dos Jorges: Jorge Moreno = **Giorgio** (redactor) y Jorge Álvarez.
 - Porteros: Guty y Fran.
+- **Club del Porro** (saga `club-del-porro`, escudo en `img/escudos/club-del-porro.jpg`): usar siempre estos motes de
+  superhéroe cuando salga el club: **Peta-Man** = Edu · **Capitán Calada** = Pope · **Rayo Verde** = Iñaki ·
+  **el Viajero Astral** = Luca · **Weederman** = sin asignar (para el próximo miembro).
 
 ## Caché del navegador
 

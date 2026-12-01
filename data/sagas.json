@@ -67,6 +67,10 @@
       "capitulos": [
         { "edicion": "2026-11-16", "texto": "Un lector del buzón alerta: «¿Qué le pasa a Jorge?». Suplente en la J8." },
         { "edicion": "2026-11-23", "texto": "Vuelve al once ante el Berrón y juega los 90 minutos." },
-        { "edicion": "2026-11-30", "texto": "Doblete en El Naranco (17' y 69') y MVP del vestuario. Mesa, delante de él: «¿Pero por qué nadie ha votado a Ariel?». Vuelve a estar triste." } ] }
+        { "edicion": "2026-11-30", "texto": "Doblete en El Naranco (17' y 69') y MVP del vestuario. Mesa, delante de él: «¿Pero por qué nadie ha votado a Ariel?». Vuelve a estar triste." } ] },
+    { "slug": "club-del-porro", "titulo": "El Club del Porro", "protagonista": "edu", "estado": "abierta",
+      "resumen": "Facción del vestuario con escudo propio. Alineación: Peta-Man (Edu), Capitán Calada (Pope), Rayo Verde (Iñaki) y el Viajero Astral (Luca). Weederman, plaza vacante.",
+      "capitulos": [
+        { "edicion": "2026-11-30", "texto": "Primeras declaraciones tras la comida del 3-3: el Viajero Astral «lo está dejando» (no fumaba desde por la mañana) y Capitán Calada no bebía hasta unirse al club (culpa de Kevin). Rumor: Peta-Man, ¿segundo entrenador o primero?" } ] }
   ]
 }
