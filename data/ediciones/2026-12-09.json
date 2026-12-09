@@ -1,0 +1,346 @@
+{
+  "fecha": "2026-12-09",
+  "numero": 5,
+  "publicada": "2026-12-09T15:43:00Z",
+  "jornada": 11,
+  "titulo_web": "Cuatro a paladas",
+  "resumen": "0-4 en la tierra del Luis H. Pintado: doblete de Pelayo, que ya es el máximo goleador del equipo, y goles de Diego y Lorenzana desde el banquillo. Partido fácil en campo difícil, con Poli e Iñaki más pendientes de la pelea que del balón. Y por la tarde, tardeo hasta altas horas.",
+  "ticker": [
+    "Grisú 0 - 4 La Florida",
+    "Pelayo, doblete y máximo goleador del equipo: 7 goles",
+    "Diego marca desde el banquillo. Titularidades: 0 de 11",
+    "Lorenzana entra en el 70' y marca en el 73'",
+    "Poli e Iñaki: más ganas de pelea que de fútbol",
+    "Ni una amarilla para La Florida. Nadie se lo explica",
+    "Antón, bautizado en la palangana",
+    "Kevin: viernes, domingo y lunes. Los tres se le complicaron",
+    "Luca, el fichaje del tardeo",
+    "Fran no está triste: está centrado",
+    "Seis partidos seguidos sin perder",
+    "Guty y Giorgio, fuera ante el Rayo Mercadín por el horario",
+    "Próxima parada: Rayo Mercadín, en La Pixarra"
+  ],
+  "portada": {
+    "kicker": "Jornada 11 · 3ª Asturfútbol · Grupo 2",
+    "titular": [
+      "CUATRO",
+      "A PALADAS"
+    ],
+    "subtitulo": "Campo de tierra, rival enfadado y un partido que nunca estuvo en duda. Pelayo abre y cierra, Diego y Lorenzana marcan desde el banquillo y Guty deja la portería a cero. Lo más difícil del domingo fue separar a Poli y a Iñaki del Grisú.",
+    "foto": "img/vestuario/j11-campo.jpg",
+    "foto_pos": "50% 58%",
+    "foto_pie": "El campo de tierra del Luis H. Pintado, escenario del 0-4 ante el Grisú.",
+    "marcador": {
+      "local": "grisu",
+      "gl": 0,
+      "gv": 4,
+      "visitante": "florida",
+      "goles_local": [
+        "Pelayo 35' 68'",
+        "Diego 65'",
+        "Lorenzana 73'"
+      ]
+    },
+    "pieza": "cronica",
+    "laterales": [
+      {
+        "etiqueta": "Bautizo",
+        "titulo": "ANTÓN, A LA PALANGANA",
+        "texto": "Colli y Poli ofician el bautizo en las duchas del Luis H. Pintado. El bautizado, pulgar arriba.",
+        "foto": "img/vestuario/j11-bautizo-anton.jpg",
+        "pieza": "bautizo",
+        "tono": "naranja"
+      },
+      {
+        "etiqueta": "MVP",
+        "titulo": "PELAYO, EL PICHICHI DE CASA",
+        "texto": "Doblete en la tierra y 7 goles: ya nadie en La Florida ha marcado más.",
+        "foto": "img/memes/2026-12-09-3.jpg",
+        "pieza": "pelayo",
+        "tono": "negro"
+      },
+      {
+        "etiqueta": "Tangana",
+        "titulo": "POLI E IÑAKI, AL CUADRILÁTERO",
+        "texto": "Partido fácil, discusiones difíciles. Dos de los nuestros vinieron a pelear y, de paso, a jugar.",
+        "foto": "img/memes/2026-12-09-1.jpg",
+        "pieza": "tangana"
+      },
+      {
+        "etiqueta": "Exclusiva",
+        "titulo": "KEVIN, TRES DE TRES",
+        "texto": "Viernes, domingo y lunes. Tres noches de fiesta y las tres se le complicaron.",
+        "foto": "img/memes/2026-12-09-2.jpg",
+        "pieza": "kevin"
+      }
+    ],
+    "franja": [
+      {
+        "etiqueta": "Tercer tiempo",
+        "titulo": "EL TARDEO QUE NO ACABABA",
+        "texto": "La victoria se celebró como merecía. Y Luca firmó su mejor partido: el de después.",
+        "pieza": "tercer-tiempo"
+      },
+      {
+        "etiqueta": "El buzón",
+        "titulo": "JORGE SONRÍE, DURU NO APARECE",
+        "texto": "Cuatro cartas esta semana. Y una con muy mala leche contra Mesa.",
+        "pieza": "buzon"
+      },
+      {
+        "etiqueta": "Próximo rival",
+        "titulo": "RAYO MERCADÍN",
+        "texto": "Penúltimo con 6 puntos. Dom 13/12, en La Pixarra. Sin Guty ni Giorgio.",
+        "pieza": "previa",
+        "escudo": "rayo-mercadin"
+      }
+    ]
+  },
+  "piezas": [
+    {
+      "id": "cronica",
+      "seccion": "Crónica",
+      "firma": "Redacción",
+      "titulo": "Cuatro a paladas: La Florida gana fácil en un campo difícil",
+      "subtitulo": "0-4 en la tierra del Luis H. Pintado. Doblete de Pelayo, goles de Diego y Lorenzana desde el banquillo y portería a cero de Guty. Sexto partido seguido sin perder.",
+      "foto": "img/vestuario/j11-campo.jpg",
+      "foto_pie": "El Luis H. Pintado: tierra, porterías con red de pesca y mucho cielo asturiano.",
+      "cuerpo": [
+        "Domingo 6 de diciembre, a las 12:00, en el **Luis H. Pintado**, la casa del **Grisú**. Y la primera noticia del día no estaba en el rival, sino en el suelo: **campo de tierra**. Después de semanas en sintético, La Florida tuvo que acordarse de los botes raros, del polvo y de los balones que se frenan cuando menos te lo esperas.",
+        "En lo futbolístico, **partido fácil**. El Grisú, decimotercero, apenas inquietó, y su referencia, **Modou Sylla** (8 goles), empezó en el banquillo y salió en el descanso sin ver puerta. En lo demás, **partido duro**: hubo **muchas discusiones con el rival** durante todo el encuentro, y dos de los nuestros, **Poli** e **Iñaki**, parecían haber venido con **más ganas de pelea que de fútbol** (ver pieza aparte).",
+        "El gol tardó en llegar, pero llegó: **Pelayo** abrió el marcador en el **35'** (0-1) y así se llegó al descanso. Mesa movió ficha en la reanudación: **Diego** por **Kurki** (45'). Y Diego respondió como mejor sabe, desde el banquillo: **0-2** en el **65'**. Tres minutos después, **Pelayo** firmó su doblete (**0-3**, 68').",
+        "Antes, en el **59'**, **Poli** había entrado por **Duru**. En el **70'**, doble cambio: **Antón** por **Iñaki** y **Lorenzana** por **Mel**. Lorenzana tardó **tres minutos** en estrenarse en liga: **0-4** en el **73'**. Y en el **74'**, **Manute** entró por Pelayo y volvió a pisar un campo tras su rotura en el aductor.",
+        "**0-4** final, **portería a cero** para **Guty** y un dato que nadie en el vestuario sabe explicar: con todo lo que se discutió, **La Florida no vio ni una tarjeta**. El Grisú vio tres. La Florida suma **seis partidos seguidos sin perder**, llega a **21 puntos** y sube a la **sexta plaza**, a uno del Siero B."
+      ]
+    },
+    {
+      "id": "pelayo",
+      "seccion": "MVP de la jornada",
+      "firma": "Redacción",
+      "titulo": "Pelayo abre, Pelayo cierra y Pelayo ya manda en la tabla de goleadores de La Florida",
+      "subtitulo": "Doblete en el Luis H. Pintado (35' y 68') y 7 goles en liga: supera a Kurki y a Colli, que se quedan en 6.",
+      "foto": "img/memes/2026-12-09-3.jpg",
+      "foto_pie": "La cotización de Pelayo, en tiempo real.",
+      "cuerpo": [
+        "En un campo donde el balón hacía lo que quería, **Pelayo** hizo lo que quiso él. Abrió el marcador en el **35'**, cuando el partido empezaba a atascarse, y lo cerró del todo en el **68'** con el **0-3**. Dos goles en la tierra. En el 74' dejó su sitio a Manute.",
+        "Con este doblete llega a **7 goles en liga** y se convierte en el **máximo goleador de La Florida**, por delante de **Kurki** y de **Colli** (6 cada uno). En la tabla de toda la liga ya es **undécimo**. Desde aquel póker al Juvencia B en la primera edición de este periódico, no ha parado.",
+        "**MVP de la jornada** sin discusión. Y sin discusiones, que en este partido no es poco."
+      ]
+    },
+    {
+      "id": "tangana",
+      "seccion": "Tangana",
+      "firma": "Gabinete de investigación",
+      "titulo": "Poli e Iñaki vinieron a pelear (y, ya que estaban, a jugar al fútbol)",
+      "subtitulo": "El partido estaba ganado. Las discusiones con el Grisú, no tanto. Dos de los nuestros se tomaron la tarde como una velada de boxeo.",
+      "foto": "img/memes/2026-12-09-1.jpg",
+      "foto_pie": "Las prioridades del domingo, según Poli e Iñaki.",
+      "cuerpo": [
+        "El 0-4 dice que fue un paseo. Quien estuvo allí sabe que no: fue un partido **duro**, con **muchas discusiones con el rival**. Y en casi todas aparecían los mismos dos nombres: **Poli** e **Iñaki**.",
+        "**Iñaki**, titular hasta el 70', y **Poli**, que entró en el 59' por Duru, parecían tener **más ganas de pelea que de fútbol**. Cada choque era una conversación y cada conversación, un cara a cara. Esta redacción no sabe qué les había hecho el Grisú, pero sí sabe que el marcador iba 0-2, 0-3 y 0-4 y ellos seguían a lo suyo.",
+        "**El misterio del árbitro.** Con todo lo que se habló en el campo, **ni Poli ni Iñaki vieron tarjeta**. Ni ellos ni nadie de La Florida: **cero amarillas**. El Grisú, tres. Hace dos semanas, a Górriz le sacaron una por explicar el reglamento. Esta vez, barra libre.",
+        "**La carta del buzón.** Un lector, que firma como **Bigotitos**, va más allá y nos escribe sobre Poli: se pregunta si de verdad **tenía tanto trabajo la policía esta semana** o si fue una **excusa para bajarse del coche** que iba al campo del Grisú, y si de paso no sería **para tocarle las narices a Kevin**. Luego, dice, «salió como si fuera boxeo». Su conclusión: **fue aposta**. Esta redacción no puede confirmarlo. Pero tampoco desmentirlo."
+      ]
+    },
+    {
+      "id": "bautizo",
+      "seccion": "Vestuario",
+      "firma": "Redacción",
+      "titulo": "Antón, bautizado en la palangana: Colli y Poli ofician la ceremonia",
+      "subtitulo": "En las duchas del Luis H. Pintado, una palangana verde, un recién llegado sin camiseta y dos padrinos con muchas ganas.",
+      "foto": "img/vestuario/j11-bautizo-anton.jpg",
+      "foto_pie": "Antón, dentro de la palangana. Colli y Poli, ejerciendo de padrinos. Pulgar arriba del bautizado.",
+      "cuerpo": [
+        "Las imágenes hablan solas. Vestuario del Luis H. Pintado, después del 0-4: **Antón**, sin camiseta y metido dentro de una **palangana verde gigante**, recibe el **bautizo** de manos de **Colli** y **Poli**, que le sujetan la cabeza y los hombros con la solemnidad que la ocasión merece.",
+        "Antón, lejos de resistirse, posa con el **pulgar arriba**. Es lo que se espera de un buen bautizado.",
+        "**Poli**, por cierto, venía de pasarse el partido discutiendo con medio Grisú (ver «Poli e Iñaki vinieron a pelear»). Ni así le faltaron energías para el bautizo. **Colli**, que no jugó, llegó a la ceremonia más fresco que nadie.",
+        "En lo deportivo, Antón entró en el **70'** por Iñaki y disfrutó de los últimos veinte minutos con el 0-3 en el marcador y el 0-4 llegando. Bienvenido oficialmente a La Florida, Antón. Ya no hay vuelta atrás."
+      ]
+    },
+    {
+      "id": "kevin",
+      "seccion": "Exclusiva",
+      "saga": "kevin-y-la-noche",
+      "firma": "Gabinete de investigación",
+      "titulo": "Kevin, tres de tres: fiesta el viernes, el domingo y el lunes, y los tres días se le complicaron",
+      "subtitulo": "Volvió de Valencia, volvió al once y volvió a la noche. Tres veces en cuatro días.",
+      "foto": "img/memes/2026-12-09-2.jpg",
+      "foto_pie": "El calendario de Kevin, semana del 4 al 8 de diciembre.",
+      "cuerpo": [
+        "Tras el fin de semana en Valencia viendo retirarse a Marc Márquez, **Kevin** volvió a Oviedo, al once y, según fuentes del vestuario, a la noche. Salió **el viernes**, salió **el domingo** y salió **el lunes**. Y los tres días **se le complicaron**.",
+        "Esta redacción no va a entrar en detalles: con decir que **se le complicaron los tres** queda todo dicho. Basta con saber que a nadie que haya salido con Kevin le ha extrañado.",
+        "**Lo técnico.** El partido era el domingo a las 12:00, así que **la víspera era el sábado**. Y del sábado **no nos consta nada**. Si la promesa era no salir la víspera de los partidos, técnicamente... Kevin, eres un genio.",
+        "**Lo deportivo.** Mesa había anunciado que lo pondría **de lateral** como castigo por el viaje a Valencia. Kevin fue **titular** en el Luis H. Pintado con el **dorsal 3**, el de los laterales de toda la vida, y jugó los **90 minutos**. Portería a cero. Castigo cumplido y, por lo visto, superado."
+      ]
+    },
+    {
+      "id": "tercer-tiempo",
+      "seccion": "Tercer tiempo",
+      "saga": "club-del-porro",
+      "firma": "Redacción",
+      "titulo": "El tardeo que no acababa: la victoria, bien celebrada, y Luca, el fichaje que viene del post-partido",
+      "subtitulo": "Después del 0-4, varios integrantes de la plantilla se fueron de tardeo. El tardeo se convirtió en noche. Y en la noche se habló de fichajes.",
+      "foto": "img/memes/2026-12-09-5.jpg",
+      "foto_pie": "Mesa, observando a Luca en el tardeo.",
+      "cuerpo": [
+        "Tras el partido, **varios integrantes del equipo** se fueron de **tardeo**. Un tardeo, en teoría, es eso: por la tarde. Este **se alargó hasta altas horas de la noche**. La victoria quedó, según todos los presentes, **bien celebrada**.",
+        "**El fichaje.** El gran nombre propio de la jornada no salió del acta, sino del post-partido: **Luca**, alias **el Viajero Astral**, se consolida como **gran posible fichaje para la plantilla** tras el **desempeño realizado en su post-partido**. Si aguanta igual en el minuto 90, Mesa ya sabe dónde mirar.",
+        "**El club.** Y ya que hablamos del Viajero Astral: **fuentes afirman que el Club del Porro ha sido una increíble adición al club este año**. **Peta-Man**, **Capitán Calada**, **Rayo Verde** y **el Viajero Astral** han aportado ambiente, sobremesas y, ahora, un posible fichaje. Esta redacción no puede más que darle la razón a las fuentes. El traje de **Weederman**, por cierto, sigue sin dueño."
+      ]
+    },
+    {
+      "id": "buzon",
+      "seccion": "El buzón",
+      "saga": "jorge-triste",
+      "firma": "Redacción",
+      "titulo": "Jorge vuelve a sonreír, Duru no aparece y alguien quiere hablar (muy en serio) de Mesa",
+      "subtitulo": "Cuatro cartas en el buzón esta semana. Todas publicadas. Una de ellas, con un vocabulario que no vamos a reproducir aquí.",
+      "foto": "img/memes/2026-12-09-4.jpg",
+      "foto_pie": "La filosofía de Diego, que también tiene carta pendiente con Mesa.",
+      "cuerpo": [
+        "**Jorge vuelve a sonreír.** Nuestro lector **Bigotitos** detectó el viernes a **Jorge Álvarez** muy sonriente. Pensó que era por los dos goles en El Naranco. Pero no: según él, **lo pillaron con unas chicas en el Jamón**. Su teoría: *«yo creo que volvió con la ex o encontró el amor»*. Sumamos un dato: el jurado popular le dio el **MVP de la J10** con **6 de 7 votos** (ver breves). Con eso y con lo del Jamón, la saga **«La tristeza de Jorge»** entra en fase de revisión.",
+        "**¿Dónde estaba Duru?** El mismo lector pregunta: *«¿Estaba Duru malo el domingo? ¿Jugó de verdad o era otra persona? ¿No le gusta el fútbol playa?»*. El acta dice que **Duru fue titular** y que dejó su sitio a Poli en el **59'**. Lo de si era él o un doble, el acta no lo aclara. Lo del fútbol playa, por la tierra del Luis H. Pintado, nos parece una pregunta legítima.",
+        "**La manía de Mesa.** Un tercer lector, que firma con un seudónimo que esta redacción no va a repetir, pregunta *«si se puede hablar de una vez por todas»* de la **manía que le tiene Mesa**. Lo pregunta con palabras sobre la cabeza del míster que tampoco vamos a repetir. Lo que sí podemos decir es que **no está solo**: esta misma semana, Mesa ha empezado a **calentar el banquillo** para dos jugadores que no pueden ir al próximo partido por el horario (ver la previa). Señor lector anónimo: le leemos. Mesa, también.",
+        "**Y la de Poli**, sobre el coche que iba al Grisú, va en la pieza de la tangana."
+      ]
+    },
+    {
+      "id": "fran",
+      "seccion": "La portería",
+      "saga": "guerra-porteros",
+      "firma": "Gabinete de investigación",
+      "titulo": "Fran no está triste: está centrado (y deja el Club de la Comedia)",
+      "subtitulo": "Se le vio serio y apagado. Los confidentes de esta redacción lo aclaran: es concentración. Y llega justo a tiempo.",
+      "foto": "img/memes/2026-12-09-7.jpg",
+      "foto_pie": "Fran, según el vestuario. Fran, según los confidentes.",
+      "cuerpo": [
+        "En las últimas semanas, más de uno ha visto a **Fran** serio, callado, con cara de pocos amigos. Y en el vestuario corrió el rumor: **Fran está triste**.",
+        "Pues no. **Confidentes de esta redacción** nos aseguran que lo que ha pasado es otra cosa: Fran **se ha alejado del Club de la Comedia** porque **notaba que su rendimiento estaba cayendo**. Menos chistes, más guantes. **No está triste: está más centrado**.",
+        "Y llega justo a tiempo. **Guty** dejó la portería a cero en el Luis H. Pintado, pero **no podrá estar ante el Rayo Mercadín** por el horario. Así que todo apunta a que **La Chopa vuelve bajo palos** el domingo. La guerra de los guantes, otra vez abierta.",
+        "Fran: el Club de la Comedia te echará de menos. La portería, no tanto: allí ya te esperaban."
+      ]
+    },
+    {
+      "id": "contadores",
+      "seccion": "Los contadores",
+      "firma": "Redacción",
+      "titulo": "Diego marca sin ser titular (otra vez), Lorenzana se estrena y Manute vuelve a jugar",
+      "subtitulo": "Repaso a las sagas abiertas tras la jornada 11.",
+      "cuerpo": [
+        "**Diego**: entra en el descanso por Kurki y marca el **0-2** en el **65'**. Segundo gol en liga. Titularidades: **0 en 11 jornadas**. A este paso, el día que sea titular no sabrá qué hacer.",
+        "**Lorenzana**: entra en el **70'** y marca en el **73'**. **Primer gol en liga**, a los tres minutos. Eficacia pura.",
+        "**Manute**: tras la rotura en el aductor de las chilenas, vuelve a jugar en liga: entra en el **74'** por Pelayo. Las chilenas, de momento, siguen prohibidas.",
+        "**La guerra de los guantes**: **Guty**, titular y **portería a cero**. **Fran**, al banquillo... hasta el domingo (ver «Fran no está triste»).",
+        "**El rincón del servidor**: Giorgio, titular los 90 minutos y sin incidentes. Que conste en acta, que no siempre se puede decir.",
+        "**El contador de los once metros**: **ningún penalti en contra** en la J11. Se queda en **5**. Tampoco a favor.",
+        "**Kurki**: titular y sustituido en el descanso. **Pope** y **Mingo** no aparecen en el acta. **Colli**, convocado y sin minutos: dedicó sus energías al bautizo."
+      ]
+    },
+    {
+      "id": "tabla",
+      "seccion": "La tabla",
+      "firma": "Redacción",
+      "titulo": "La Florida sube a la sexta plaza y se queda a un punto del Siero B",
+      "subtitulo": "Seis partidos sin perder. Arriba, Celtic y La Manjoya siguen sin frenar.",
+      "cuerpo": [
+        "Arriba, lo de siempre: **Celtic de Puerto** (9-0 al Juvencia B) y **La Manjoya** (7-2 al Rosal) suman **diez victorias en once jornadas** y **30 puntos**. Detrás, **Centro Asturiano** (0-6 en el campo del Rayo Mercadín, nuestro próximo rival) y **Berrón** (2-4 en Colloto) se quedan en **25**.",
+        "El **Siero B** empata 3-3 en el campo de **Guillén Lafuerza** y se queda en **22**. Guillén suma **21**, los mismos que La Florida, que le adelanta en la clasificación oficial y sube a la **sexta plaza**: a **uno** del Siero, a **cuatro** del Centro Asturiano y del Berrón.",
+        "Números de La Florida: **21 puntos** (6 victorias, 3 empates y 2 derrotas), **34 goles a favor y 14 en contra**, y **seis partidos seguidos sin perder**: San Ignacio (2-4), Juvencia B (9-0), Rosal (0-2), Berrón (1-1), Centro Asturiano (3-3) y Grisú (0-4).",
+        "Abajo, el **Grisú** cae a la **decimocuarta** plaza con 7 puntos, el **Rayo Mercadín** es **penúltimo** con 6 y el **Juvencia B** sigue colista con 4."
+      ]
+    },
+    {
+      "id": "previa",
+      "seccion": "Previa J12",
+      "firma": "Redacción",
+      "titulo": "El Rayo Mercadín, en La Pixarra: partido sencillo... sin Guty, sin Giorgio y con Mesa tomando nota",
+      "subtitulo": "Penúltimo, con 6 puntos y viene de encajar seis. Sobre el papel, tres puntos. En el banquillo, dos asientos calentándose.",
+      "escudo": "rayo-mercadin",
+      "cuerpo": [
+        "**Jornada 12 · domingo 13 de diciembre · La Pixarra**: **La Florida – Rayo Mercadín**. El rival es **penúltimo con 6 puntos** (2 victorias y 9 derrotas) y viene de perder **0-6 en casa ante el Centro Asturiano**. Vuelta al sintético, en casa y ante uno de los últimos: **parece sencillo**. Y precisamente por eso, cuidado.",
+        "**Las bajas.** **Guty** y **Giorgio** (redactor de este periódico) **no estarán en la convocatoria**: el **horario** del partido no les permite acudir. Mesa, que no olvida, ya ha empezado a **calentar los asientos del banquillo** para castigarlos por ello **el resto de jornadas**. Esta redacción protesta formalmente. Sin mucha esperanza.",
+        "**Las consecuencias.** Sin Guty, todo apunta a que **Fran**, más centrado que nunca, vuelve a la portería. Y sin Giorgio, queda un hueco atrás para quien Mesa quiera premiar. Con Manute de vuelta y Antón bautizado, no faltan candidatos.",
+        "Las claves: **no confiarse**, volver a dejar la portería a cero y que **Poli e Iñaki** guarden las ganas de pelea para el balón. Seis sin perder. A por el séptimo."
+      ]
+    }
+  ],
+  "breves": [
+    {
+      "titulo": "Veredicto: Jorge, MVP de la J10",
+      "texto": "El jurado popular habla claro: Jorge Álvarez, 6 votos; Górriz, 1; Mingo, 0; Ariel, 0. Mesa preguntaba por qué nadie había votado a Ariel. Siguen sin votarle."
+    },
+    {
+      "titulo": "Cero amarillas",
+      "texto": "Con todas las discusiones del domingo, el acta no recoge ni una tarjeta para La Florida. Al Grisú le sacaron tres."
+    },
+    {
+      "titulo": "Seis sin perder",
+      "texto": "San Ignacio, Juvencia B, Rosal, Berrón, Centro Asturiano y Grisú: 23 goles a favor y 6 en contra en las últimas seis jornadas."
+    },
+    {
+      "titulo": "Sylla, sin premio",
+      "texto": "El máximo goleador del Grisú (8 goles) salió en el descanso. No vio puerta. Guty, portería a cero."
+    }
+  ],
+  "memes": [
+    {
+      "img": "img/memes/2026-12-09-3.jpg",
+      "alt": "Stonks: Pelayo, doblete en tierra, 7 goles y máximo goleador",
+      "pieza": "pelayo"
+    },
+    {
+      "img": "img/memes/2026-12-09-1.jpg",
+      "alt": "Drake: jugar al fútbol en Grisú no; discutir con todo el Grisú sí",
+      "pieza": "tangana"
+    },
+    {
+      "foto": "img/vestuario/j11-bautizo-anton.jpg",
+      "arriba": "BIENVENIDO A LA FLORIDA",
+      "abajo": "AQUÍ SE BAUTIZA EN PALANGANA",
+      "pos": "50% 60%",
+      "alt": "Antón, bautizado en la palangana por Colli y Poli",
+      "pieza": "bautizo"
+    },
+    {
+      "img": "img/memes/2026-12-09-2.jpg",
+      "alt": "¿Fiesta el viernes, el domingo o el lunes? ¿Por qué no los tres?",
+      "pieza": "kevin"
+    },
+    {
+      "img": "img/memes/2026-12-09-5.jpg",
+      "alt": "¿Es esto una paloma?: Mesa, Luca en el tardeo, ¿es esto un fichaje?",
+      "pieza": "tercer-tiempo"
+    },
+    {
+      "img": "img/memes/2026-12-09-7.jpg",
+      "alt": "Harold: Fran «triste»; en realidad, más centrado que nunca",
+      "pieza": "fran"
+    },
+    {
+      "img": "img/memes/2026-12-09-4.jpg",
+      "alt": "Roll Safe: no te pueden quitar la titularidad si nunca te la dan",
+      "pieza": "contadores"
+    },
+    {
+      "img": "img/memes/2026-12-09-6.jpg",
+      "alt": "El plan de Gru: Guty y Giorgio no pueden ir por el horario, Mesa toma nota, les calienta el banquillo para el resto de jornadas",
+      "pieza": "previa"
+    }
+  ],
+  "encuesta": {
+    "id": "pelea-j11",
+    "pregunta": "¿Quién tenía más ganas de pelea en el Luis H. Pintado?",
+    "opciones": [
+      "Poli: venía del coche con ganas",
+      "Iñaki: Rayo Verde, rayo rojo",
+      "Los dos, a partes iguales",
+      "El árbitro, por no sacar ni una amarilla"
+    ]
+  },
+  "proximo": {
+    "j": 12,
+    "fecha": "2026-12-13",
+    "rival": "rayo-mercadin",
+    "casa": true
+  }
+}

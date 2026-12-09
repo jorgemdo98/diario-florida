@@ -1,13 +1,13 @@
 {
   "competicion": "3ª Asturfútbol · Grupo 2",
   "temporada": "2026-2027",
-  "fuente": "https://www.asturfutbol.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codcompeticion=22880347&codgrupo=23036375&codjornada=10",
+  "fuente": "https://www.asturfutbol.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codcompeticion=22880347&codgrupo=23036375&codjornada=11",
   "fuente_goleadores": "https://www.asturfutbol.es/pnfg/NPcd/NFG_CMP_Goleadores?cod_primaria=1000120&codcompeticion=22880347&codtemporada=22&codgrupo=23036375",
-  "actualizado": "2026-11-30",
-  "ultima_jornada": 10,
+  "actualizado": "2026-12-09",
+  "ultima_jornada": 11,
   "nuestro": "florida",
   "_nota_orden": "Orden oficial de la última jornada (desempates de la federación). Si no coincide con los resultados, la web recalcula por puntos, diferencia y goles.",
-  "clasificacion_oficial": ["celtic","manjoya","centro-asturiano","berron","siero","guillen","florida","san-ignacio","oviedo-city","efro","fresneda","rosal","grisu","colloto","rayo-mercadin","juvencia"],
+  "clasificacion_oficial": ["celtic","manjoya","centro-asturiano","berron","siero","florida","guillen","san-ignacio","oviedo-city","efro","fresneda","rosal","colloto","grisu","rayo-mercadin","juvencia"],
   "equipos": {
     "celtic":           { "nombre": "Celtic de Puerto F.C. \"A\"",     "corto": "Celtic de Puerto", "siglas": "CEL", "color": "#1d3b8f", "escudo": null },
     "berron":           { "nombre": "Berrón C.F. \"A\"",              "corto": "Berrón",           "siglas": "BER", "color": "#e6c200", "escudo": "img/escudos/berron.jpg" },
@@ -56,7 +56,10 @@
       ["colloto", 4, 2, "juvencia"], ["rayo-mercadin", 2, 3, "rosal"], ["florida", 1, 1, "berron"], ["grisu", 3, 1, "centro-asturiano"] ] },
     { "n": 10, "fecha": "2026-11-29", "partidos": [
       ["efro", 4, 1, "grisu"], ["fresneda", 2, 5, "guillen"], ["siero", 2, 0, "oviedo-city"], ["san-ignacio", 0, 2, "celtic"],
-      ["juvencia", 1, 2, "manjoya"], ["rosal", 2, 1, "colloto"], ["berron", 2, 1, "rayo-mercadin"], ["centro-asturiano", 3, 3, "florida"] ] }
+      ["juvencia", 1, 2, "manjoya"], ["rosal", 2, 1, "colloto"], ["berron", 2, 1, "rayo-mercadin"], ["centro-asturiano", 3, 3, "florida"] ] },
+    { "n": 11, "fecha": "2026-12-06", "partidos": [
+      ["efro", 4, 4, "fresneda"], ["guillen", 3, 3, "siero"], ["oviedo-city", 0, 2, "san-ignacio"], ["celtic", 9, 0, "juvencia"],
+      ["manjoya", 7, 2, "rosal"], ["colloto", 2, 4, "berron"], ["rayo-mercadin", 0, 6, "centro-asturiano"], ["grisu", 0, 4, "florida"] ] }
   ],
   "calendario_florida": [
     { "j": 1,  "fecha": "2026-09-27", "rival": "oviedo-city",      "casa": true },
@@ -91,34 +94,35 @@
     { "j": 30, "fecha": "2027-05-16", "rival": "celtic",           "casa": true }
   ],
   "goleadores_liga": [
-    { "jugador": "Rivera Rodríguez, Darío", "equipo": "guillen", "pj": 9, "goles": 15 },
-    { "jugador": "García Vázquez, Rodrigo", "equipo": "centro-asturiano", "pj": 10, "goles": 11 },
-    { "jugador": "Suárez Alcántara, Marcos", "equipo": "manjoya", "pj": 10, "goles": 11 },
-    { "jugador": "Pérez Nina, Brayan Alfredo", "equipo": "oviedo-city", "pj": 10, "goles": 11 },
+    { "jugador": "Rivera Rodríguez, Darío", "equipo": "guillen", "pj": 10, "goles": 16 },
+    { "jugador": "Suárez Alcántara, Marcos", "equipo": "manjoya", "pj": 11, "goles": 13 },
+    { "jugador": "García Vázquez, Rodrigo", "equipo": "centro-asturiano", "pj": 11, "goles": 12 },
+    { "jugador": "Taín García, Alejandro", "equipo": "celtic", "pj": 10, "goles": 11 },
+    { "jugador": "Pérez Nina, Brayan Alfredo", "equipo": "oviedo-city", "pj": 11, "goles": 11 },
+    { "jugador": "Borge Uría, Cristian", "equipo": "celtic", "pj": 11, "goles": 10 },
     { "jugador": "Díaz Onís, Juan José", "equipo": "siero", "pj": 7, "goles": 9 },
-    { "jugador": "Borge Uría, Cristian", "equipo": "celtic", "pj": 10, "goles": 9 },
-    { "jugador": "Sylla, Modou", "equipo": "grisu", "pj": 8, "goles": 8 },
-    { "jugador": "Menéndez Mesa, Joel", "equipo": "guillen", "pj": 8, "goles": 7 },
-    { "jugador": "Tain García, Alejandro", "equipo": "celtic", "pj": 9, "goles": 7 },
-    { "jugador": "Valle Martínez, Marcos Jesús", "equipo": "florida", "pj": 8, "goles": 6 },
+    { "jugador": "Sylla, Modou", "equipo": "grisu", "pj": 9, "goles": 8 },
+    { "jugador": "Menéndez Mesa, Joel", "equipo": "guillen", "pj": 9, "goles": 8 },
+    { "jugador": "Suárez García, Manuel", "equipo": "siero", "pj": 10, "goles": 7 },
+    { "jugador": "Eyaralar Baizán, Pelayo Vicente", "equipo": "florida", "pj": 11, "goles": 7 },
+    { "jugador": "Riestra Costales, Florentino", "equipo": "berron", "pj": 7, "goles": 6 },
     { "jugador": "Collar García, Sergio", "equipo": "florida", "pj": 8, "goles": 6 },
-    { "jugador": "Suárez García, Manuel", "equipo": "siero", "pj": 9, "goles": 6 },
-    { "jugador": "Rendón Cifuentes, Santiago", "equipo": "celtic", "pj": 9, "goles": 6 },
-    { "jugador": "Flórez Urdangaray, Juan", "equipo": "san-ignacio", "pj": 9, "goles": 6 },
-    { "jugador": "Manzano Gómez, Christian", "equipo": "berron", "pj": 10, "goles": 6 }
+    { "jugador": "Valle Martínez, Marcos Jesús", "equipo": "florida", "pj": 9, "goles": 6 },
+    { "jugador": "Manzano Gómez, Christian", "equipo": "berron", "pj": 11, "goles": 6 }
   ],
   "goleadores_florida": [
-    { "jugador": "Valle Martínez, Marcos Jesús", "apodo": "Kurki", "pj": 8, "goles": 6 },
+    { "jugador": "Eyaralar Baizán, Pelayo Vicente", "apodo": "Pelayo", "pj": 11, "goles": 7 },
+    { "jugador": "Valle Martínez, Marcos Jesús", "apodo": "Kurki", "pj": 9, "goles": 6 },
     { "jugador": "Collar García, Sergio", "apodo": "Colli", "pj": 8, "goles": 6 },
-    { "jugador": "Eyaralar Baizán, Pelayo Vicente", "apodo": "Pelayo", "pj": 10, "goles": 5 },
-    { "jugador": "Álvarez García, Jorge", "apodo": "Jorge", "pj": 10, "goles": 4 },
-    { "jugador": "Ortigoza López, Ariel Virgilio", "apodo": "Ari", "pj": 7, "goles": 2 },
+    { "jugador": "Álvarez García, Jorge", "apodo": "Jorge", "pj": 11, "goles": 4 },
+    { "jugador": "González-Quirós Vázquez, Diego", "apodo": "Diego", "pj": 8, "goles": 2 },
+    { "jugador": "Ortigoza López, Ariel Virgilio", "apodo": "Ari", "pj": 8, "goles": 2 },
     { "jugador": "Rodríguez Serrano, Daniel", "apodo": "Serra", "pj": 4, "goles": 1 },
-    { "jugador": "Martínez Martínez, Antón", "apodo": "Antón", "pj": 3, "goles": 1 },
-    { "jugador": "González-Quirós Vázquez, Diego", "apodo": "Diego", "pj": 7, "goles": 1 },
-    { "jugador": "Górriz Álvarez, Pedro", "apodo": "Pedro Górriz", "pj": 9, "goles": 1 },
+    { "jugador": "Martínez Martínez, Antón", "apodo": "Antón", "pj": 4, "goles": 1 },
+    { "jugador": "Lorenzana Honorato, Miguel", "apodo": "Lorenzana", "pj": 7, "goles": 1 },
     { "jugador": "Sandoval Sisa, Domingo Gabriel", "apodo": "Mingo", "pj": 9, "goles": 1 },
-    { "jugador": "Prieto Gabelas, Pablo", "apodo": "Poli", "pj": 10, "goles": 1 },
-    { "jugador": "Prieto Álvarez, Pedro", "apodo": "Duru", "pj": 10, "goles": 1 }
+    { "jugador": "Górriz Álvarez, Pedro", "apodo": "Pedro Górriz", "pj": 10, "goles": 1 },
+    { "jugador": "Prieto Gabelas, Pablo", "apodo": "Poli", "pj": 11, "goles": 1 },
+    { "jugador": "Prieto Álvarez, Pedro", "apodo": "Duru", "pj": 11, "goles": 1 }
   ]
 }

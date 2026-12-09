@@ -1,6 +1,8 @@
 {
   "_nota": "Banco de fotos para el generador de memes. Añade aquí cada foto nueva que se guarde en img/ig/ (fuente: Instagram del club).",
   "fotos": [
+    { "src": "img/vestuario/j11-bautizo-anton.jpg", "texto": "Antón, bautizado en la palangana por Colli y Poli (J11)", "fecha": "2026-12-06" },
+    { "src": "img/vestuario/j11-campo.jpg", "texto": "El campo de tierra del Luis H. Pintado (J11)", "fecha": "2026-12-06" },
     { "src": "img/ig/j10-1.jpg", "texto": "Once ante el Centro Asturiano (J10)", "fecha": "2026-11-29" },
     { "src": "img/vestuario/j9-la-chopa.jpg", "texto": "Fran, La Chopa", "fecha": "2026-11-22" },
     { "src": "img/vestuario/j9-campo.jpg", "texto": "Saque de esquina ante el Berrón (J9)", "fecha": "2026-11-22" },
