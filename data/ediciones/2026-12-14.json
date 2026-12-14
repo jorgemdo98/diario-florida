@@ -31,7 +31,7 @@
     "pieza": "cronica",
     "laterales": [
       { "etiqueta": "MVP", "titulo": "DIEGO: TITULAR Y GOL EN EL MINUTO 2", "texto": "Doce jornadas esperando su primera titularidad. Le bastaron dos minutos para justificarla.", "foto": "img/memes/2026-12-14-2.jpg", "pieza": "mvp", "tono": "naranja" },
-      { "etiqueta": "El rincón del servidor", "titulo": "MESA, DÉJAME DUCHARME", "texto": "Gafas de sol en la primera parte, toalla en la segunda y dos peticiones de ducha denegadas.", "foto": "img/memes/2026-12-14-6.jpg", "pieza": "ducha", "tono": "negro" },
+      { "etiqueta": "El rincón del servidor", "titulo": "MESA, DÉJAME DUCHARME", "texto": "Gafas de sol en la primera parte, toalla en la segunda y dos peticiones de ducha denegadas.", "foto": "img/memes/2026-12-14-7.jpg", "pieza": "ducha", "tono": "negro" },
       { "etiqueta": "Vestuario", "titulo": "POLI A MESA: «NO ME HABLES»", "texto": "El míster le gritó, Poli se enfadó y el pitido final no lo arregló.", "foto": "img/memes/2026-12-14-5.jpg", "pieza": "vestuario" },
       { "etiqueta": "La caja", "titulo": "KEVIN Y PELAYO, 3 € CADA UNO", "texto": "Amarilla por protestar, multa de la casa. La caja del vestuario lo agradece.", "foto": "img/memes/2026-12-14-4.jpg", "pieza": "vestuario" }
     ],
@@ -71,7 +71,7 @@
       "id": "ducha", "seccion": "El rincón del servidor", "saga": "rincon-del-servidor", "firma": "Giorgio",
       "titulo": "Mesa, déjame ducharme: crónica de un suplente con gafas de sol, toalla y prisa",
       "subtitulo": "Iba a quedarme fuera por el horario. Al final fui. Para no jugar, ver la primera parte con gafas de sol y pedir dos veces permiso para ir a la ducha.",
-      "foto": "img/memes/2026-12-14-6.jpg", "foto_pie": "Reconstrucción fiel (más o menos) del banquillo de La Pixarra. Montaje: la redacción.",
+      "foto": "img/memes/2026-12-14-7.jpg", "foto_pie": "Recreación del banquillo de La Pixarra, generada con IA. El neceser, por si Mesa le dejaba ducharse.",
       "cuerpo": [
         "La semana pasada, este periódico anunciaba que **Giorgio no estaría** ante el Rayo Mercadín por el horario. Al final **estuve**. Convocado y **suplente**. Sin jugar ni un minuto.",
         "**Primera parte.** Vista **desde el banquillo y con gafas de sol**. No por postureo: hacía **mucho sol** y, sin ellas, no veía nada. Que conste.",
@@ -145,7 +145,7 @@
     { "titulo": "Material: semana que viene", "texto": "Tras el Club del Porro, le toca al Club de Mesa: Ariel, Gabri, Giorgio y Lorenzana. Giorgio, esta vez, sin prisa por ducharse." }
   ],
   "memes": [
-    { "img": "img/memes/2026-12-14-6.jpg", "alt": "Montaje: Giorgio en el banquillo de La Pixarra, con gafas de sol, la camiseta de La Florida y la toalla al cuello", "pieza": "ducha" },
+    { "img": "img/memes/2026-12-14-7.jpg", "alt": "Recreación con IA: Giorgio sentado en el banquillo de La Pixarra, con gafas de sol, la camiseta de La Florida, la toalla al cuello y el neceser al lado, mientras los suplentes calientan", "pieza": "ducha" },
     { "img": "img/memes/2026-12-14-2.jpg", "alt": "Drake: salir desde el banquillo once jornadas no; ser titular y marcar en el minuto 2 sí", "pieza": "mvp" },
     { "img": "img/memes/2026-12-14-3.jpg", "alt": "El plan de Gru: pido ir a la ducha en el primer cambio, «no», lo pido otra vez tras tres cambios más, «Iñaki puede mancarse calentando»", "pieza": "ducha" },
     { "img": "img/memes/2026-12-14-5.jpg", "alt": "Spider-Man: Mesa, «¡POLI!»; Poli, «No me hables»", "pieza": "vestuario" },
