@@ -79,6 +79,13 @@ supabase/schema.sql   tablas `comentarios` y `votos`
   superhéroe cuando salga el club: **Peta-Man** = Edu · **Capitán Calada** = Pope · **Rayo Verde** = Iñaki ·
   **el Viajero Astral** = Luca · **Weederman** = sin asignar (para el próximo miembro).
 
+## Turno del material
+
+`data/material.json`: los cinco grupos que sacan y recogen el material en los entrenamientos (Vieyos → Porro → Mesa →
+Comedia → Burpee + Llorón) y una semana de referencia. La portada calcula sola el grupo de cada semana (cuadro
+«Material esta semana» del lateral). En cada edición, mencionar el grupo que toca (franja o breve). Si el vestuario
+se salta o cambia un turno, ajustar `referencia` (lunes y grupo) en vez de tocar el código.
+
 ## Caché del navegador
 
 GitHub Pages cachea CSS/JS ~10 min. Si cambias `css/` o `js/`, sube la versión en los HTML:

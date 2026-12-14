@@ -229,8 +229,20 @@ async function vozDelLector(cont, ed, prev, esUltima) {
     ${items.length ? `<div class="voz">${items.map(tarjeta).join("")}</div>` : ""}
     ${espera ? `<p class="voz-espera">📬 Hay <b>${espera}</b> mensaje${espera === 1 ? "" : "s"} en el buzón esperando a la próxima edición. <a href="buzon.html">Manda el tuyo</a>.</p>` : ""}`;
 }
+/* Turno de material: el grupo de la semana se calcula a partir de data/material.json (rotación semanal). */
+function materialHTML(mat) {
+  if (!mat?.grupos?.length) return "";
+  const dia = 864e5, hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+  const lunes = new Date(hoy - ((hoy.getDay() + 6) % 7) * dia);
+  const ref = new Date(mat.referencia.lunes + "T00:00:00");
+  const n = mat.grupos.length, sem = Math.round((lunes - ref) / (7 * dia));
+  const g = mat.grupos[(((mat.referencia.grupo + sem) % n) + n) % n], sig = mat.grupos[(((mat.referencia.grupo + sem + 1) % n) + n) % n];
+  return `<section class="caja material"><h3>Material esta semana</h3><div class="pad">
+    <p class="mat-grupo">${esc(g.nombre)}</p><p class="mat-miembros">${g.miembros.map(esc).join(" · ")}</p>
+    <p class="aviso">Sacan y recogen el material en los entrenamientos. La semana que viene: <b>${esc(sig.nombre)}</b>.</p></div></section>`;
+}
 async function paginaEdicion(root) {
-  const [indice, liga, sagas] = await Promise.all([getJSON("data/ediciones/index.json"), getJSON("data/liga.json"), getJSON("data/sagas.json")]);
+  const [indice, liga, sagas, material] = await Promise.all([getJSON("data/ediciones/index.json"), getJSON("data/liga.json"), getJSON("data/sagas.json"), getJSON("data/material.json").catch(() => null)]);
   const pedida = new URLSearchParams(location.search).get("e");
   const orden = [...indice].sort((a, b) => b.fecha.localeCompare(a.fecha));
   const meta = orden.find(e => e.fecha === pedida) || orden[0];
@@ -269,6 +281,7 @@ async function paginaEdicion(root) {
       <main id="piezas"><h2 class="seccion-t">En esta edición</h2></main>
       <aside class="side">
         <section>${proximoHTML(liga, ed.proximo)}</section>
+        ${materialHTML(material)}
         <section>${anuncio("roba")}</section>
         <section id="encuesta"></section>
         <section class="caja"><h3>Clasificación <a href="liga.html">Completa ›</a></h3>${tablaHTML(liga, { compacta: true })}</section>

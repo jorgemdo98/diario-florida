@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-12-14",
+  "numero": 6,
+  "publicada": "2026-12-14T08:24:00Z",
+  "jornada": 12,
+  "titulo_web": "Un gol y a la ducha",
+  "resumen": "1-0 al Rayo Mercadín en La Pixarra: Diego, titular por primera vez, marca de córner en el minuto 2 y es MVP. Partido gris, Fran deja la portería a cero, Poli no quiere hablar con Mesa y Giorgio solo quería ducharse.",
+  "ticker": [
+    "La Florida 1 - 0 Rayo Mercadín",
+    "Diego, titular por primera vez en 12 jornadas: gol en el minuto 2",
+    "Diego, MVP de la jornada",
+    "Fran, portería a cero: tercera de la temporada",
+    "Siete partidos seguidos sin perder",
+    "Poli a Mesa: «No me hables»",
+    "Kevin y Pelayo, multados con 3 € por protestar",
+    "Giorgio pide ir a la ducha dos veces. Mesa dice que no",
+    "El Rayo Mercadín vino con once y sin un solo suplente",
+    "Material esta semana: le toca al Club del Porro",
+    "Próxima parada: Colloto, a domicilio"
+  ],
+  "portada": {
+    "kicker": "Jornada 12 · 3ª Asturfútbol · Grupo 2",
+    "titular": ["UN GOL", "Y A LA DUCHA"],
+    "subtitulo": "Diego, titular por primera vez esta temporada, marca de córner en el minuto 2 y ahí se acaba el fútbol. El resto, un partido gris en el que nadie estuvo fino. Tres puntos, portería a cero de Fran, siete partidos sin perder... y un suplente que solo quería ducharse.",
+    "foto": "img/ig/j12-1-portada.jpg",
+    "foto_pos": "100% 30%",
+    "foto_movil": "img/ig/j12-1-movil.jpg",
+    "foto_pie": "El once de La Florida en La Pixarra antes del 1-0 al Rayo Mercadín.",
+    "marcador": { "local": "florida", "gl": 1, "gv": 0, "visitante": "rayo-mercadin",
+      "goles_local": ["Diego 2'"] },
+    "pieza": "cronica",
+    "laterales": [
+      { "etiqueta": "MVP", "titulo": "DIEGO: TITULAR Y GOL EN EL MINUTO 2", "texto": "Doce jornadas esperando su primera titularidad. Le bastaron dos minutos para justificarla.", "foto": "img/memes/2026-12-14-2.jpg", "pieza": "mvp", "tono": "naranja" },
+      { "etiqueta": "El rincón del servidor", "titulo": "MESA, DÉJAME DUCHARME", "texto": "Gafas de sol en la primera parte, toalla en la segunda y dos peticiones de ducha denegadas.", "foto": "img/memes/2026-12-14-1.jpg", "pieza": "ducha", "tono": "negro" },
+      { "etiqueta": "Vestuario", "titulo": "POLI A MESA: «NO ME HABLES»", "texto": "El míster le gritó, Poli se enfadó y el pitido final no lo arregló.", "foto": "img/memes/2026-12-14-5.jpg", "pieza": "vestuario" },
+      { "etiqueta": "La caja", "titulo": "KEVIN Y PELAYO, 3 € CADA UNO", "texto": "Amarilla por protestar, multa de la casa. La caja del vestuario lo agradece.", "foto": "img/memes/2026-12-14-4.jpg", "pieza": "vestuario" }
+    ],
+    "franja": [
+      { "etiqueta": "Material esta semana", "titulo": "LE TOCA AL CLUB DEL PORRO", "texto": "Pope, Iñaki, Luca y Manute sacan y recogen. La semana que viene, el Club de Mesa.", "pieza": "material" },
+      { "etiqueta": "La portería", "titulo": "FRAN, PORTERÍA A CERO", "texto": "La Chopa vuelve bajo palos y no encaja. Tercera portería a cero del curso.", "pieza": "contadores" },
+      { "etiqueta": "Próximo rival", "titulo": "COLLOTO B", "texto": "7 puntos, viene de perder 4-1 con el Centro Asturiano. Dom 20/12, a domicilio.", "pieza": "previa", "escudo": "colloto" }
+    ]
+  },
+  "piezas": [
+    {
+      "id": "cronica", "seccion": "Crónica", "firma": "Redacción",
+      "titulo": "Un gol y a la ducha: Diego resuelve en el minuto 2 un partido en el que nadie estuvo fino",
+      "subtitulo": "Se planteaba sencillo ante el penúltimo y acabó siendo duro. Gol de córner al inicio, portería a cero de Fran y tres puntos que valen oro. Siete partidos sin perder.",
+      "foto": "img/ig/j12-1.jpg", "foto_pie": "El once inicial ante el Rayo Mercadín, con Diego por fin entre los titulares.",
+      "cuerpo": [
+        "Domingo 13 de diciembre, **15:45**, **La Pixarra**. Enfrente, el **Rayo Mercadín**, penúltimo con 6 puntos, que se presentó con **once jugadores y ni un solo suplente** en el acta. Todo invitaba a pensar en una tarde tranquila. No lo fue.",
+        "La noticia llegó antes de que nadie se acomodara: **minuto 2**, **córner a favor** y **Diego**, **titular por primera vez en toda la temporada**, la mete. **1-0.** Doce jornadas esperando su sitio en el once y le bastaron dos minutos para reclamarlo (ver «MVP»).",
+        "Y ahí se acabó lo bonito. Lo que vino después fue un **partido duro**, de los que se atascan, en el que **ningún jugador estuvo fino** y **el equipo en su totalidad salió poco acertado**. Amarillas para **Diego** (20') y **Pelayo** (25') en la primera parte, y el marcador sin moverse.",
+        "Mesa empezó a mover el banquillo en el **57'**: **Colli** por **Diego**. En el **68'**, triple cambio: **Duru** por **Lucho**, **Mingo** por **Kurki** y **Mel** por **Ari**. Amarilla para **Pope** (66') y, en el **82'**, el último cambio: **Iñaki** por **Kevin**, que acababa de ver amarilla. Desde el banquillo, un suplente con toalla miraba el reloj (ver «Mesa, déjame ducharme»).",
+        "El Rayo Mercadín apenas inquietó y **Fran**, de vuelta en la portería, firmó su **tercera portería a cero** del curso. **1-0** final. No fue bonito, pero son **tres puntos**: **siete partidos seguidos sin perder**, **24 puntos** y **sexta plaza**, a **uno** del Siero B."
+      ]
+    },
+    {
+      "id": "mvp", "seccion": "MVP de la jornada", "saga": "diego-banquillo", "firma": "Redacción",
+      "titulo": "Diego, por fin titular: gol en el minuto 2 y MVP por segunda jornada seguida",
+      "subtitulo": "Doce jornadas saliendo desde el banquillo, ni convocado ante el Berrón, gol en Grisú desde el banquillo... y en su primera titularidad, el gol que vale tres puntos.",
+      "foto": "img/memes/2026-12-14-2.jpg", "foto_pie": "La carrera de Diego en La Florida, resumida en dos viñetas.",
+      "cuerpo": [
+        "Desde la primera edición de este periódico, **Diego** tiene saga propia: **la travesía del banquillo**. Once jornadas sin ser titular. Ni siquiera convocado ante el Berrón. Diez minutos en El Naranco y gol en Grisú **saliendo desde el banquillo**. El contador de titularidades, clavado en **cero**.",
+        "Hasta el domingo. Mesa le puso en el once ante el Rayo Mercadín y Diego respondió en **dos minutos**: **gol de córner**, **1-0** y partido resuelto. Fue **el único gol del partido** y el que vale **tres puntos**. Dos jornadas seguidas marcando: **3 goles en liga**.",
+        "Para el vestuario, **MVP de la jornada**, y ya van **dos seguidas**. Y no solo por el gol: en un partido en el que **nadie estuvo fino**, el que marcó la diferencia fue él, en la primera jugada.",
+        "**Saga cerrada.** La travesía del banquillo termina con **una titularidad y un gol**. Mesa, la pelota está en tu tejado: el delantero estrella ha hablado. **El vídeo del gol está en el Instagram del club.**"
+      ]
+    },
+    {
+      "id": "ducha", "seccion": "El rincón del servidor", "saga": "rincon-del-servidor", "firma": "Giorgio",
+      "titulo": "Mesa, déjame ducharme: crónica de un suplente con gafas de sol, toalla y prisa",
+      "subtitulo": "Iba a quedarme fuera por el horario. Al final fui. Para no jugar, ver la primera parte con gafas de sol y pedir dos veces permiso para ir a la ducha.",
+      "foto": "img/memes/2026-12-14-1.jpg", "foto_pie": "Reconstrucción fiel (más o menos) del banquillo de La Pixarra. Montaje: la redacción.",
+      "cuerpo": [
+        "La semana pasada, este periódico anunciaba que **Giorgio no estaría** ante el Rayo Mercadín por el horario. Al final **estuve**. Convocado y **suplente**. Sin jugar ni un minuto.",
+        "**Primera parte.** Vista **desde el banquillo y con gafas de sol**. No por postureo: hacía **mucho sol** y, sin ellas, no veía nada. Que conste.",
+        "**Segunda parte.** Mesa manda **a calentar a los cinco cambios**. Y ahí lo vi claro: no iba a jugar. Así que, cuando hizo **el primer cambio** (57'), le pregunté si podía **ir a ducharme**, para no tener que hacer cola luego con todo el equipo. **No me dejó.**",
+        "Volví a preguntarlo cuando hizo **tres cambios más** (68'). **Tampoco.** Su argumento: todavía podía salir **si Iñaki se mancaba calentando**. Mesa, ¿no ves que **Iñaki está calentando sin molestias**? Me quiero ir a duchar. **Déjame ducharme.**",
+        "Al final tuve que esperar a que **entrase Iñaki**, el **último cambio** (82'), para poder ir a la ducha. **Tres puntos para el equipo.** Pero, por favor, Mesa: **déjame ducharme**."
+      ]
+    },
+    {
+      "id": "vestuario", "seccion": "Vestuario", "saga": "kevin-y-la-noche", "firma": "Gabinete de investigación",
+      "titulo": "Poli no quiere hablar con Mesa, y Kevin y Pelayo pagan 3 € por protestar",
+      "subtitulo": "El parte disciplinario de la jornada 12: un enfado con el míster y dos multas para la caja.",
+      "foto": "img/memes/2026-12-14-5.jpg", "foto_pie": "El final del partido entre Poli y Mesa, en una imagen.",
+      "cuerpo": [
+        "**Poli contra Mesa.** Al final del partido, **Poli se enfadó con Mesa** porque el míster **le gritó**. Y Poli lo dejó claro: **que no le hablase**. Ni la victoria ni el 1-0 arreglaron la situación. Hace una semana, Poli se pasó la tarde de Grisú discutiendo con medio rival; esta vez, el elegido fue su propio entrenador.",
+        "**La caja de las multas.** **Kevin** y **Pelayo** vieron **amarilla por protestar al árbitro**, y en La Florida eso tiene precio: **3 € cada uno** para la caja del vestuario. Pelayo vio la suya en el **25'**; Kevin, en el **82'**, justo antes de dejar su sitio a Iñaki.",
+        "Esta redacción hace cuentas: **dos protestas, seis euros**. A este ritmo, la caja del vestuario paga la comida de Navidad antes de que acabe la primera vuelta. Kevin, que tiene experiencia en celebraciones, ya puede ir eligiendo sitio."
+      ]
+    },
+    {
+      "id": "material", "seccion": "Servicio público", "saga": "club-del-porro", "firma": "Redacción",
+      "titulo": "El turno del material: esta semana le toca al Club del Porro",
+      "subtitulo": "Cada semana, un grupo saca y recoge el material en los entrenamientos. Para que nadie se haga el despistado, desde hoy el periódico lo recuerda.",
+      "cuerpo": [
+        "En La Florida, el material no se saca solo. Cada semana, **un grupo de la plantilla** se encarga de **sacarlo y recogerlo** en los entrenamientos, y los grupos van **rotando por orden**. La semana pasada le tocó al **Club de los Vieyos**.",
+        "**Esta semana: el Club del Porro.** Le toca a **Pope**, **Iñaki**, **Luca** y **Manute**. Sí, Luca, el Viajero Astral, que aún no tiene ficha pero ya tiene turno de material. Eso es compromiso.",
+        "**La rotación completa:** Club de los Vieyos (Górriz, Kevin, Mel, Luis y Colli) → **Club del Porro** (Pope, Iñaki, Luca y Manute) → Club de Mesa (Ariel, Gabri, Giorgio y Lorenzana) → Club de la Comedia (Diego, Kurki, Duru y Antón) → Club del Burpee + Llorón (Poli, José Manuel, Jorge y Pelayo). Y vuelta a empezar.",
+        "A partir de ahora, el grupo de cada semana aparece en la columna lateral de la portada, en el cuadro **«Material esta semana»**. Se actualiza solo cada lunes. Ya no hay excusas."
+      ]
+    },
+    {
+      "id": "contadores", "seccion": "Los contadores", "firma": "Redacción",
+      "titulo": "Fran deja la portería a cero, el contador de penaltis no se mueve y Diego cierra su saga",
+      "subtitulo": "Repaso a las sagas abiertas tras la jornada 12.",
+      "cuerpo": [
+        "**La guerra de los guantes**: sin **Guty**, que no pudo ir por el horario, **Fran** vuelve a la portería y responde con **portería a cero**: la **tercera** de la temporada (J1, J8 y J12). Guty lleva dos (J7 y J11). Más centrado que nunca, como contábamos la semana pasada.",
+        "**El contador de los once metros**: **ningún penalti** ni a favor ni en contra. Se queda en **5** encajados. Dos jornadas seguidas sin penaltis en contra, la mejor racha de la temporada (igualada).",
+        "**La travesía del banquillo**: **cerrada**. Diego, titular por primera vez y gol en el minuto 2 (ver «MVP»).",
+        "**Kevin**: titular y cambiado en el 82', con amarilla y multa incluidas. De su fin de semana, esta vez, no nos ha llegado nada. Lo cual, tratándose de Kevin, es noticia.",
+        "**Mingo**: entra en el 68' por Kurki. **Pope**: titular y amarilla en el 66'. **Colli**: entra en el 57' por Diego. Tras oficiar el bautizo de Antón la semana pasada, esta vez sin palangana."
+      ]
+    },
+    {
+      "id": "tabla", "seccion": "La tabla", "firma": "Redacción",
+      "titulo": "La Manjoya pincha en el Berrón y La Florida sigue sexta, a un punto del Siero",
+      "subtitulo": "El Celtic se escapa con 33 puntos. Detrás, todo se aprieta.",
+      "cuerpo": [
+        "La jornada deja una sorpresa arriba: el **Berrón** le gana **3-1** a **La Manjoya**, que se queda en **30 puntos**. El **Celtic de Puerto** (1-3 en el campo del Rosal) se escapa con **33**. **Centro Asturiano** (4-1 al Colloto B) y **Berrón** suman **28**.",
+        "El **Siero B** golea 5-1 al Efro B y llega a **25**. Y justo detrás, **La Florida** y **Guillén Lafuerza** (2-5 en San Ignacio), con **24**. La clasificación oficial nos deja **sextos**.",
+        "Números de La Florida: **24 puntos** (7 victorias, 3 empates y 2 derrotas), **35 goles a favor y 14 en contra** y **siete partidos seguidos sin perder**. La última derrota fue el 25 de octubre, ante el Siero B.",
+        "Abajo, el **Rayo Mercadín** sigue penúltimo con 6 puntos y el **Juvencia B** colista con 4."
+      ]
+    },
+    {
+      "id": "previa", "seccion": "Previa J13", "firma": "Redacción",
+      "titulo": "Último partido del año: a Colloto, a por el octavo sin perder",
+      "subtitulo": "El Colloto B es decimotercero con 7 puntos. Antes del parón de Navidad, toca cerrar el año como se ha cerrado el otoño.",
+      "escudo": "colloto",
+      "cuerpo": [
+        "**Jornada 13 · domingo 20 de diciembre · a domicilio**: **Colloto B – La Florida**. El rival es **decimotercero con 7 puntos** (2 victorias, 1 empate y 9 derrotas) y viene de perder **4-1 en el campo del Centro Asturiano**.",
+        "Es **el último partido de 2026**. Después llega el parón y la liga no vuelve hasta el **10 de enero**, con La Manjoya en La Pixarra.",
+        "Las claves: **salir con la intensidad de los dos primeros minutos** de este domingo y mantenerla los otros noventa, que **Fran** repita portería a cero, que **nadie proteste** (la caja ya tiene bastante) y que **Poli y Mesa** se vuelvan a hablar antes del domingo.",
+        "Y una petición de la redacción: Mesa, si en Colloto vuelves a mandar a calentar a los cinco cambios, **deja que el sexto se vaya a la ducha**."
+      ]
+    }
+  ],
+  "breves": [
+    { "titulo": "Once y sin suplentes", "texto": "El Rayo Mercadín se presentó en La Pixarra con once jugadores y ni un solo suplente en el acta. Aun así, solo pudimos marcarle uno." },
+    { "titulo": "Siete sin perder", "texto": "San Ignacio, Juvencia B, Rosal, Berrón, Centro Asturiano, Grisú y Rayo Mercadín: 24 goles a favor y 6 en contra en las últimas siete jornadas." },
+    { "titulo": "El gol, en vídeo", "texto": "El 1-0 de Diego, de córner y en el minuto 2, está en el Instagram del club (@clubatleticodelaflorida). Recomendamos verlo más de una vez." },
+    { "titulo": "Material: semana que viene", "texto": "Tras el Club del Porro, le toca al Club de Mesa: Ariel, Gabri, Giorgio y Lorenzana. Giorgio, esta vez, sin prisa por ducharse." }
+  ],
+  "memes": [
+    { "img": "img/memes/2026-12-14-1.jpg", "alt": "Montaje: Giorgio en el banquillo de La Pixarra con gafas de sol, camiseta de La Florida y toalla: «Mesa, ¿puedo ir ya a la ducha?»", "pieza": "ducha" },
+    { "img": "img/memes/2026-12-14-2.jpg", "alt": "Drake: salir desde el banquillo once jornadas no; ser titular y marcar en el minuto 2 sí", "pieza": "mvp" },
+    { "img": "img/memes/2026-12-14-3.jpg", "alt": "El plan de Gru: pido ir a la ducha en el primer cambio, «no», lo pido otra vez tras tres cambios más, «Iñaki puede mancarse calentando»", "pieza": "ducha" },
+    { "img": "img/memes/2026-12-14-5.jpg", "alt": "Spider-Man: Mesa, «¡POLI!»; Poli, «No me hables»", "pieza": "vestuario" },
+    { "img": "img/memes/2026-12-14-4.jpg", "alt": "Stonks: amarilla por protestar, multa de 3 €", "pieza": "vestuario" }
+  ],
+  "encuesta": {
+    "id": "ducha-j12",
+    "pregunta": "¿Debería Mesa dejar ducharse a los suplentes que ya no van a jugar?",
+    "opciones": ["Sí, en cuanto hace el primer cambio", "Solo cuando entra el último cambio", "Nunca: el suplente sufre con el equipo hasta el final", "Que se duche Mesa primero"]
+  },
+  "proximo": { "j": 13, "fecha": "2026-12-20", "rival": "colloto", "casa": false }
+}

@@ -1,0 +1,11 @@
+{
+  "_nota": "Grupos que sacan y recogen el material en los entrenamientos (PDF «Grupos de material · Temporada 2026/27»). Rotan cada semana en este orden. La web calcula sola el grupo de la semana a partir de «referencia»: el lunes indicado le tocó al grupo con ese índice (0 = el primero).",
+  "referencia": { "lunes": "2026-12-14", "grupo": 1 },
+  "grupos": [
+    { "nombre": "Club de los Vieyos", "miembros": ["Górriz", "Kevin", "Mel", "Luis", "Colli"] },
+    { "nombre": "Club del Porro", "miembros": ["Pope", "Iñaki", "Luca", "Manute"] },
+    { "nombre": "Club de Mesa", "miembros": ["Ariel", "Gabri", "Giorgio", "Lorenzana"] },
+    { "nombre": "Club de la Comedia", "miembros": ["Diego", "Kurki", "Duru", "Antón"] },
+    { "nombre": "Club del Burpee + Llorón", "miembros": ["Poli", "José Manuel", "Jorge", "Pelayo"] }
+  ]
+}

@@ -329,3 +329,5 @@ footer.pie a{color:#fff}
 .voz-firma{font-family:var(--f-cond);font-weight:800;margin-top:6px;text-align:right}
 .voz-espera{font-family:var(--f-cond);font-size:18px;background:var(--negro);color:#fff;padding:10px 14px}
 .voz-espera a{color:var(--naranja)}
+.material .mat-grupo{margin:0;font-family:var(--f-tit);font-size:24px;text-transform:uppercase;color:var(--naranja);line-height:1.1}
+.material .mat-miembros{margin:4px 0 8px;font-family:var(--f-cond);font-weight:800;font-size:16px}
